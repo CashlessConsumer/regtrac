@@ -29,9 +29,11 @@ fetch "https://sidbi.in"          "$RAW/sidbi.html"  || { echo "FETCH FAIL sidbi
 fetch "https://nfra.gov.in"       "$RAW/nfra.html"   || { echo "FETCH FAIL nfra";   FAILED=1; }
 fetch "https://www.npci.org.in"   "$RAW/npci.html"   || { echo "FETCH FAIL npci (Akamai; optional)"; }
 
-python3 scripts/build.py       || exit 1
-python3 scripts/bloggen.py     || exit 1
-python3 scripts/social_check.py || echo "SOCIAL CHECK FAIL (non-fatal)"
+# /usr/local/bin/python3 has duckdb + pillow; the linuxbrew python3 on PATH has neither.
+PY=/usr/local/bin/python3; [ -x "$PY" ] || PY=python3
+$PY scripts/build.py       || exit 1
+$PY scripts/bloggen.py     || exit 1
+$PY scripts/social_check.py || echo "SOCIAL CHECK FAIL (non-fatal)"
 
 if [ -n "$(git status --porcelain -- data ':(exclude)data/raw' '*.html' blog css)" ]; then
   git add -A
