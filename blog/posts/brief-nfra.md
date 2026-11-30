@@ -1,6 +1,6 @@
 ---
 title: National Financial Reporting Authority — what changed, and what to watch
-date: 2026-09-13
+date: 2026-11-30
 regulator: nfra
 regulator_name: National Financial Reporting Authority
 event_type: register_note
@@ -22,11 +22,11 @@ sources:
 
 Audit oversight with real enforcement teeth and no door for the public.
 
-*RegTrac Brief · 2026-09-13 · Statutory · adjacent · register as of 12 September 2026*
+*RegTrac Brief · 2026-11-30 · Statutory · adjacent · register as of 27 November 2026*
 
 ## What changed
 
-- No sourced change is logged for NFRA since RegTrac's register was rebuilt on 12 September 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-nfra.html)).
+- No sourced change is logged for NFRA since RegTrac's register was rebuilt on 27 November 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-nfra.html)).
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - NFRA publishes no retail grievance channel; the only path to raise a concern runs through the audit regulator's own process after the fact.
 - Enforcement-led oversight means the public learns of audit failure mainly through orders, not through routine disclosure.
 - RegTrac's register logs no sourced change at NFRA since it was built.
-- *Every watchpoint above is tracked against the [RegTrac register entry for NFRA](https://regtrac.cashlessconsumer.in/reg-nfra.html), as rebuilt on 12 September 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for NFRA](https://regtrac.cashlessconsumer.in/reg-nfra.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

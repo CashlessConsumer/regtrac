@@ -29,7 +29,7 @@ sources:
 
 The oldest and most powerful financial regulator in India — and the one that touches the most people. The RBI licenses and supervises banks, NBFCs and payment systems, sets interest-rate policy through the Monetary Policy Committee, and runs the ombudsman scheme that is most Indians' only practical route to compensation when a bank or wallet loses their money.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 12 September 2026*
+*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
 
 ## What changed
 
@@ -42,7 +42,7 @@ The oldest and most powerful financial regulator in India — and the one that t
 - **Deputy Governor:** Shirish Chandra Murmu (since 2025-10) ([appointment source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
 - **Deputy Governor:** T. Rabi Sankar (since 2021-08 — Portfolios: IT, foreign exchange (post-Oct 2025 rejig); in office as of Sep 2026) ([appointment source](https://m.economictimes.com/news/economy/policy/reserve-bank-of-india-rejigs-portfolios-of-deputy-governors/articleshow/124425308.cms)).
 - **Deputy Governor:** Swaminathan Janakiraman (since 2023-06 — Reappointed 2 years from 26 Jun 2026 (till 2028); portfolios: supervision, financial inclusion) ([appointment source](https://m.economictimes.com/news/economy/policy/rbi-deputy-governor-swaminathan-j-gets-two-year-extension/articleshow/131536922.cms)).
-- *Register position as rebuilt on 12 September 2026; every line above carries its own source.*
+- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -67,7 +67,7 @@ The RBI *recognises* India's fintech SROs — FACE and UFF — so who sits insid
 - The top jobs are central-government appointments; the Board mix is government-nominated. Leadership churn (2024-25) happened entirely through ACC decisions.
 - The SRO framework formally hands industry consensus formation (fees, codes, grievance standards) to industry bodies — [SROTrac tracks who those members are](https://srotrac.cashlessconsumer.in).
 - Consultation practice: draft master directions invite comments, but the RBI does not systematically publish who commented or what changed — the LobbyWatch gap.
-- *Every watchpoint above is tracked against the [RegTrac register entry for RBI](https://regtrac.cashlessconsumer.in/reg-rbi.html), as rebuilt on 12 September 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for RBI](https://regtrac.cashlessconsumer.in/reg-rbi.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

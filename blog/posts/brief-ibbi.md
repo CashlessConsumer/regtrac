@@ -27,7 +27,7 @@ sources:
 
 The regulator for the end of the corporate life cycle: insolvency professionals, their agencies, information utilities, and the process rules under the Insolvency and Bankruptcy Code, 2016. For consumers it matters disproportionately — homebuyers became financial creditors under the IBC, so IBBI process rules decide whether flat-buyers in a stuck project recover money or watch it dissipate.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 12 September 2026*
+*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
 
 ## What changed
 
@@ -38,7 +38,7 @@ The regulator for the end of the corporate life cycle: insolvency professionals,
 - **Chairperson:** Ravi Mital (since 2021-10 — Tenure ended 13 Sep 2026 on turning 65 (five-year term or age 65, whichever earlier); successor search had opened Jun 2026; attendance list of the 30th FSDC meeting (23 Oct 2026) records his successor in acting charge, succeeding M S Sahoo) ([appointment source](https://m.economictimes.com/news/india/jayanti-prasad-gets-additional-charge-as-insolvency-and-bankruptcy-board-chairperson/articleshow/134396665.cms)).
 - **Chairperson (additional charge):** Jayanti Prasad (since 2026-09 — Whole-Time Member; additional charge 13 Sep-25 Nov 2026, ended when Rahul Madan took charge as Chairperson; 1986-batch IA&AS; charge had been set to lapse on his own IBBI tenure completing 20 Nov 2026 absent a successor, succeeding Ravi Mital) ([appointment source](https://www.thehindubusinessline.com/money-and-banking/rahul-madan-takes-charge-as-ibbi-chairperson/article71747475.ece)).
 - **Chairperson:** Rahul Madan (since 2026-11 — Five-year term from 25 Nov 2026 (date of assuming charge) or until further orders, whichever earlier; MCA appointment notified in the Gazette of India; ex-Managing Director of IIIPI (Indian Institute of Insolvency Professionals of ICAI) for 6+ years; CA, cost and management accountant, qualified insolvency professional; 24+ years in banking (SBI, Kotak Mahindra, ICICI); MCA Secretary named him chairperson-designate at IIIPI's 10th Foundation Day (Nov 2026), succeeding Ravi Mital (Jayanti Prasad held additional charge in the interim, 13 Sep-25 Nov 2026)) ([appointment source](https://m.economictimes.com/news/india/rahul-madan-takes-charge-as-ibbi-chairperson-for-five-year-term/articleshow/136238832.cms)).
-- *Register position as rebuilt on 12 September 2026; every line above carries its own source.*
+- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -62,7 +62,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - The **IBC Amendment Act, 2026** bars resolution professionals from acting as liquidators in the same matter — a revolving-door fix forced by persistent practice.
 - The **Corporate Laws (Amendment) Bill, 2026 (Clause 73)** would make IBBI the country's statutory valuation authority — a major power expansion grafted onto an insolvency regulator; valuation is where insolvency money is made and lost.
 - Committee-of-creditors discretion (CoC is dominated by financial creditors) is where consumer claims get haircuts; IBBI writes those rules.
-- *Every watchpoint above is tracked against the [RegTrac register entry for IBBI](https://regtrac.cashlessconsumer.in/reg-ibbi.html), as rebuilt on 12 September 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for IBBI](https://regtrac.cashlessconsumer.in/reg-ibbi.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

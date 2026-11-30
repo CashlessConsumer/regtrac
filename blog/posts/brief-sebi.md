@@ -28,7 +28,7 @@ sources:
 
 The markets regulator. Everything listed, everything pooled, everything sold as an investment: brokers, mutual funds, AIFs, IPOs, takeover codes, insider trading. SEBI writes the rules, licenses the players, investigates, and adjudicates — all three powers in one body, which is both its strength and its standing conflict-of-interest.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 12 September 2026*
+*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
 
 ## What changed
 
@@ -41,7 +41,7 @@ The markets regulator. Everything listed, everything pooled, everything sold as 
 - **Whole-Time Member:** Kamlesh Chandra Varshney (since 2023-09 — Reappointed 2026-09-15 by ACC (DoPT order; gazette S.O. 5142(E), 18 Sep) beyond 19 Sep 2026 until 4 Aug 2029 or further orders; oversees Corporate Finance, CFI, Integrated Surveillance, Legal Affairs) ([appointment source](https://gazettetracker.com/g/CG-DL-E-18092026-276316)).
 - **Whole-Time Member:** Amarjeet Singh (since 2023-09 — 3-year term nominally ended 31 Aug 2026; renewal or extension notification not located in public sources as of 2026-11-30 - flagged for checking; DEA invited applications for two WTM posts (Oct 2026) and third-party trackers list only Varshney, Pradhan and Murty as serving WTMs (affairsmap, 15 Oct 2026), yet Singh continued to be called Whole-Time Member in some Nov 2026 coverage (Free Press Journal, 21 Nov 2026) and is still listed on Wikipedia's board roster - stale titles or an unpublished extension; treat as unresolved) ([appointment source](https://bfsi.economictimes.indiatimes.com/articles/govt-begins-search-for-2-whole-time-sebi-members-invites-applications/131474536)).
 - **Whole-Time Member:** K V Ramana Murty (since 2026-04 — 3-year term; took charge 15 Apr 2026 (PR 24/2026); IDAS (1991) officer, ex-Addl CGDA) ([appointment source](https://www.sebi.gov.in/media-and-notifications/press-releases/apr-2026/shri-k-v-r-murty-takes-charge-as-whole-time-member-sebi_100932.html)).
-- *Register position as rebuilt on 12 September 2026; every line above carries its own source.*
+- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -64,7 +64,7 @@ SEBI-recognised SROs (AMFI, ANMI, BASL) sit in SROTrac's future scope: [SROTrac]
 - The previous chair's 2024-25 term ended amid unprecedented public scrutiny of the chair's personal disclosures — the appointment process itself (ACC, no public shortlist) was the structural weakness everyone pointed at.
 - Consultation papers are public; who responds, and which responses get accepted, is not systematically published — the LobbyWatch gap.
 - Industry-standard setters (AMFI, BASL, ANMI) are SEBI-recognised SROs — industry writing its own code again; their rosters are a future SROTrac extension.
-- *Every watchpoint above is tracked against the [RegTrac register entry for SEBI](https://regtrac.cashlessconsumer.in/reg-sebi.html), as rebuilt on 12 September 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for SEBI](https://regtrac.cashlessconsumer.in/reg-sebi.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 
