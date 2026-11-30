@@ -36,7 +36,21 @@ TYPE_LABELS = _build.TYPE_LABELS
 
 POSTS_DIR = os.path.join(ROOT, "blog", "posts")
 BLOG_DIR = os.path.join(ROOT, "blog")
-BUILD_UTC = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+
+def _feed_build_date(posts):
+    """Newest post date (RFC 822) — content-derived, so an unchanged feed is byte-identical."""
+    latest = ""
+    for p in posts:
+        d = (p.get("date") or "")[:10]
+        try:
+            datetime.strptime(d, "%Y-%m-%d")
+        except ValueError:
+            continue
+        latest = max(latest, d)
+    if not latest:
+        return ""
+    return datetime.strptime(latest, "%Y-%m-%d").strftime("%a, %d %b %Y 00:00:00 +0000")
 
 BLOG_CSS = """
 .crumbs{margin:0 0 14px;font-size:.9rem}
@@ -165,7 +179,7 @@ def post_page(p):
 <p class="crumbs">{crumb_reg}</p>
 <div class="meta">{esc(p["date"])} · {esc(str(p["meta"].get("event_type", "")))} {sb}</div>
 {p["html"]}
-<p class="personas">Editorial swarm: {signoffs} · gated by <code>scripts/editorial.py</code> on {BUILD_UTC}.</p>
+<p class="personas">Editorial swarm: {signoffs} · gated by <code>scripts/editorial.py</code>.</p>
 </article>
 <p style="max-width:780px;margin:14px auto 0"><a href="index.html">← All briefs</a></p>'''
     return page(str(p["meta"].get("title", p["slug"])),
@@ -299,7 +313,7 @@ def feed(posts):
   <link>{BASE}/blog/</link>
   <description>Per-regulator briefs on India's statutory financial regulators.</description>
   <language>en-in</language>
-  <lastBuildDate>{datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")}</lastBuildDate>{items}
+  <lastBuildDate>{_feed_build_date(pubs)}</lastBuildDate>{items}
 </channel></rss>
 '''
 

@@ -1,3 +1,6 @@
 regtrac.scratch
 __pycache__/
 *.pyc
+
+# written by scripts/refresh.sh — local run marker for the freshness watchdog
+.last_refresh

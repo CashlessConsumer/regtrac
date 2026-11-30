@@ -1,14 +1,48 @@
 #!/usr/bin/env python3
 """RegTrac site builder: data/*.csv + content/*.md -> static HTML + DuckDB + llms.txt + sitemap."""
-import csv, html, json, os, re, sqlite3, sys
+import csv, hashlib, html, json, os, re, sqlite3, sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import frontmatter  # noqa: E402
 BASE = "https://regtrac.cashlessconsumer.in"
-AS_OF = "26 Oct 2026"
-BUILD_UTC = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+
+def _asset_hash(*names):
+    """Cache-bust token that changes only when the referenced assets change."""
+    h = hashlib.sha1()
+    for n in names:
+        try:
+            with open(os.path.join(ROOT, n), "rb") as f:
+                h.update(f.read())
+        except OSError:
+            h.update(n.encode())
+    return h.hexdigest()[:10]
+
+
+def _register_as_of():
+    """Newest ISO date in events.csv, clamped to today: the register's factual as-of.
+
+    Deterministic, so an unchanged register rebuilds byte-identically and the
+    daily refresh's NO-CHANGE branch can actually fire.
+    """
+    latest = ""
+    try:
+        with open(os.path.join(ROOT, "data", "events.csv"), newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                v = (row.get("date") or "").strip()[:10]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v) and v > latest:
+                    latest = v
+    except OSError:
+        pass
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return datetime.strptime(min(latest or today, today), "%Y-%m-%d").strftime("%d %b %Y")
+
+
+AS_OF = _register_as_of()
+ASSET_V = _asset_hash("css/style.css", "js/main.js", "js/search.js")
+BUILD_UTC = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")  # console output only — never written into pages
 
 TYPE_LABELS = {
     "statutory_core": "Statutory regulator",
@@ -101,10 +135,7 @@ def esc(s):
 SEARCH_STYLE = '<style>.search-page input{width:100%;font:inherit;font-size:1.15rem;padding:.6em .8em;border:1px solid #b9b9c4;background:#fff;border-radius:4px;margin:.6em 0 1em}.search-page input:focus{outline:2px solid #1d4ed8;outline-offset:1px}.ss-layer{margin:1.2em 0}.ss-layer h2{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#44454f;margin:0 0 .5em}.ss-count{font-family:monospace;background:#e3e6f8;border-radius:3px;padding:0 .4em;margin-left:.4em}.ss-hit{margin:.55em 0;display:flex;flex-direction:column}.ss-hit a{font-weight:600}.ss-desc{color:#44454f}.ss-snip{color:#5a5b66;font-size:.9em}.ss-mute{color:#5a5b66}</style>'
 PAGE_BODY = '<section class="wrap search-page"><h1>Search the stack</h1><p>One query across the sousveillance stack: rule-writers (RegTrac), rule-borrowers (SROTrac), rule-buyers (LobbyWatch). Press <kbd>/</kbd> to focus.</p><input id="stack-search-input" type="search" autocomplete="off" autofocus placeholder="e.g. UPI, NBFC, IBBI, revolving door, consultation"><div id="stack-search-status" aria-live="polite"></div><div id="stack-search-results"></div></section>'
 LAYER_CFG = '{"key":"regtrac","label":"RegTrac \\u2014 rule-writers","base":"https://regtrac.cashlessconsumer.in/","self":true},{"key":"srotrac","label":"SROTrac \\u2014 rule-borrowers","base":"https://srotrac.cashlessconsumer.in/"},{"key":"lobbywatch","label":"LobbyWatch \\u2014 rule-buyers","base":"https://lobbywatch.cashlessconsumer.in/"}'
-BUILD_TS = '202609270741'
-
-
-BUILD_TS = '202609270742'
+BUILD_TS = ASSET_V
 
 
 def nav(active, depth=0):
@@ -140,7 +171,7 @@ def footer():
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>RegTrac</strong> — statutory financial regulators of India, tracked by <a href="https://cashlessconsumer.in" rel="noopener">CashlessConsumer</a>. Not affiliated with any regulator; every leadership fact is sourced per entry.</p>
-    <p class="colophon">Layer 1 of the sousveillance stack: RegTrac (rule-writers) · <a href="https://srotrac.cashlessconsumer.in">SROTrac</a> (rule-borrowers) · <a href="https://lobbywatch.cashlessconsumer.in">LobbyWatch</a> (rule-buyers) · leadership as of {AS_OF} · built {BUILD_UTC}</p>
+    <p class="colophon">Layer 1 of the sousveillance stack: RegTrac (rule-writers) · <a href="https://srotrac.cashlessconsumer.in">SROTrac</a> (rule-borrowers) · <a href="https://lobbywatch.cashlessconsumer.in">LobbyWatch</a> (rule-buyers) · leadership as of {AS_OF}</p>
     <p><a href="https://regtrac.cashlessconsumer.in/about.html">Methodology</a> · <a href="https://regtrac.cashlessconsumer.in/llms.txt">llms.txt</a> · <a href="https://github.com/CashlessConsumer/regtrac" rel="noopener">Data &amp; code: GitHub</a></p>
     <p><strong>Data: CC BY 4.0</strong> — attribution “RegTrac / CashlessConsumer”. Code: MIT.</p>
     <p>Watch the watchers — every appointment, power and grievance route is cited to a public record; corrections welcome via GitHub.</p>
@@ -177,7 +208,7 @@ def write_json_exports(pages):
         out.append({"url": url, "title": t.group(1).strip() if t else url,
                     "desc": d.group(1) if d else "",
                     "text": _strip_html(html)[:4000]})
-    meta = {"generated": BUILD_TS, "license": "CC BY 4.0", "source": BASE}
+    meta = {"generated": AS_OF, "license": "CC BY 4.0", "source": BASE}
     with open(os.path.join(ROOT, "search-index.json"), "w", encoding="utf-8") as f:
         _json.dump(dict(meta, pages=out), f, ensure_ascii=False)
     with open(os.path.join(ROOT, "regtrac.json"), "w", encoding="utf-8") as f:
@@ -215,7 +246,7 @@ def page(title, desc, body, active, extra_head="", depth=0):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d4ed8'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23f8f8fa' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="{"../" * depth}css/style.css?v={BUILD_UTC}">
+<link rel="stylesheet" href="{"../" * depth}css/style.css?v={BUILD_TS}">
 {extra_head}
 </head>
 <body>
@@ -692,7 +723,7 @@ Part of a three-layer sousveillance stack: RegTrac (rule-writers), SROTrac (rule
 CSVs + DuckDB in the repository: data/regulators.csv, data/leadership.csv, data/events.csv.
 """)
     with open(os.path.join(ROOT, "llms-full.txt"), "w") as f:
-        f.write(f"# RegTrac — full text\n\nLeadership as of {AS_OF}. Built {BUILD_UTC}.\n\n")
+        f.write(f"# RegTrac — full text\n\nLeadership as of {AS_OF}.\n\n")
         f.write("## Register\n\n")
         for r in REGS:
             f.write(f"### {r['name']} ({r['abbr']})\nType: {TYPE_LABELS[r['type']]}. Statute: {r['statute']}. Established: {r['established']}. Under: {r['ministry']}.\nMandate: {r['mandate']}\nGrievance: {r['grievance']}\nSite: {r['website']}\n\n")
@@ -765,7 +796,7 @@ def main():
     write_static()
     write_json_exports(pages)
     build_db()
-    print(f"done: {len(pages)} pages, {len(REGS)} entities, {len(LEAD)} appointments, {len(EVENTS)} events")
+    print(f"done: {len(pages)} pages, {len(REGS)} entities, {len(LEAD)} appointments, {len(EVENTS)} events — {BUILD_UTC}")
 
 if __name__ == "__main__":
     main()

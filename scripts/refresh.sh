@@ -45,4 +45,7 @@ if [ -n "$(git status --porcelain -- data ':(exclude)data/raw' '*.html' blog css
 else
   echo "NO-CHANGE: register, leadership and social links unchanged"
 fi
+# Local run marker (gitignored) — the freshness watchdog reads this instead of
+# the Last-Modified header, which only reflects the last deploy.
+date -u +%Y-%m-%dT%H:%M:%SZ > .last_refresh
 [ "$FAILED" = "0" ] && echo "REFRESH OK" || echo "REFRESH DONE (with fetch failures)"

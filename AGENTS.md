@@ -14,6 +14,7 @@ Layer 1 (rule-writers) of the sousveillance stack: RegTrac (this) + SROTrac (`Pr
 - Single source of truth: `data/*.csv` → `python3 scripts/build.py` regenerates all HTML + `data/regtrac.duckdb` + llms.txt/llms-full.txt + sitemap + robots + og.png. Never hand-edit generated HTML.
 - Deploy = push to `main` (GitHub Actions → Pages, workflow build type). Live: https://regtrac.cashlessconsumer.in (CNAME file already in repo; **DNS CNAME record `regtrac → cashlessconsumer.github.io` still needs manual add on Netlify DNS** — token cannot write DNS records).
 - duckdb ≥1.4 requires explicit column types in CREATE TABLE — build.py already emits `VARCHAR`; keep that pattern.
+- **Deterministic builds (2026-11-30):** the asset `?v=` token is a content hash of `css/style.css`+`js/main.js`+`js/search.js`, `AS_OF` derives from the newest ISO date in `data/events.csv` (clamped to today), the feed's `lastBuildDate` is the newest published post date, and `social_check.py` rewrites its JSON only when a verdict changes. No wall-clock value is written into any page or llms file — never reintroduce one, or `refresh.sh`'s NO-CHANGE branch can never fire. `scripts/refresh.sh` also writes a gitignored `.last_refresh` marker; the freshness watchdog (`85e22e77`) reads that marker, not the deployed Last-Modified header.
 - Per-rule: always pass explicit absolute output paths to any CLI that writes files (agent-browser screenshot takes `--full`, not `--full-page`).
 
 ## Blog / weekly edition

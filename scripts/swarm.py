@@ -35,7 +35,28 @@ import frontmatter  # noqa: E402
 ROOT = os.path.dirname(_HERE)
 BASE = "https://regtrac.cashlessconsumer.in"
 POSTS_DIR = os.path.join(ROOT, "blog", "posts")
-AS_OF = "12 September 2026"
+
+
+def _register_as_of():
+    """Newest ISO date in events.csv (clamped to today) — never a hard-coded constant.
+
+    Briefs state 'as rebuilt on <AS_OF>'; a frozen constant silently claims the
+    register is older than it is.
+    """
+    latest = ""
+    try:
+        with open(os.path.join(ROOT, "data", "events.csv"), newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                v = (row.get("date") or "").strip()[:10]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v) and v > latest:
+                    latest = v
+    except OSError:
+        pass
+    today = date.today().isoformat()
+    return date.fromisoformat(min(latest or today, today)).strftime("%d %B %Y")
+
+
+AS_OF = _register_as_of()
 
 TYPE_LABELS = {
     "statutory_core": "Statutory regulator",
