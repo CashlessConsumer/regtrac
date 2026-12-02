@@ -7,15 +7,23 @@ cd "$(dirname "$0")/.."
 
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
 RAW=data/raw
-fetch() { # fetch <url> <outfile>
-  curl -sL --max-time 40 -A "$UA" "$1" -o "$2" && [ -s "$2" ]
+fetch() { # fetch <url> <outfile> — keeps the old snapshot if the new one is a WAF block page
+  local tmp; tmp=$(mktemp)
+  curl -sL --max-time 40 -A "$UA" "$1" -o "$tmp"
+  if [ -s "$tmp" ] && ! grep -qiE 'cloudflare|access denied|attention required|edgesuite|just a moment' "$tmp"; then
+    mv "$tmp" "$2"
+  else
+    rm -f "$tmp"; return 1
+  fi
 }
 
 FAILED=0
 # Homepage snapshots backing the social-presence drift check. Failures are
 # non-fatal: a stale snapshot keeps the previous verdict, the check just skips
-# a beat. npcI + nabard block plain curl (Akamai / cookie wall) — the refresh
-# agent may top these up via agent-browser when the snapshot is missing.
+# a beat, so one blocked day must not overwrite a good snapshot — fetch() above
+# rejects WAF block pages (a Cloudflare page for nhb and an Akamai 403 for npci
+# silently landed in data/raw on 2026-12-01 and faked a drift alarm).
+# npci + nabard block plain curl entirely; top those up via agent-browser / ocitwo.
 fetch "https://www.rbi.org.in"    "$RAW/rbi.html"    || { echo "FETCH FAIL rbi";    FAILED=1; }
 fetch "https://www.sebi.gov.in"   "$RAW/sebi.html"   || { echo "FETCH FAIL sebi";   FAILED=1; }
 fetch "https://irdai.gov.in"      "$RAW/irdai.html"  || { echo "FETCH FAIL irdai";  FAILED=1; }
