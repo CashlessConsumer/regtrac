@@ -29,7 +29,7 @@
     <link type="text/css" href="https://www.sidbi.in/assets/front/css/owl.theme.default.min.css" rel="stylesheet">
 
 
-    <style nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+    <style nonce="jTGkAl8SsGMx3m/l7aqrdA==">
         #myModal a {
     color: #A82700 !important;
 }
@@ -2167,7 +2167,7 @@
  
     </style>
     
-        <script type="application/ld+json" nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+        <script type="application/ld+json" nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 {
   "@context": "https://schema.org",
   "@type": ["BankOrCreditUnion", "GovernmentOrganization"],
@@ -2252,7 +2252,7 @@
   ]
 }
 </script> 
-<script type="application/ld+json" nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script type="application/ld+json" nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -2326,7 +2326,7 @@
 
 <body class="main-wrapper-en">
     
-<style nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<style nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 
     .mainNavigation .logo.col-2 {
  display: flex;
@@ -2348,19 +2348,342 @@ img.img-fluid.gptw-badge {
   .gptw-badge { display: none; }  /* hide badge on very small screens */
 }
 
-
+/* Global Accessibility Fixes (WCAG 2.1 & GIGW 3.0) */
+/* SID-114453: Keep <header> semantic wrapper while preserving fixed navbar + flow top-bar */
+header {
+    position: static !important;
+}
+.sidbi-sticky-nav-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1045;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+header.stickyHeader .sidbi-sticky-nav-wrap {
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+}
+header .top-bar {
+    margin-top: 104px;
+}
+/* SID-114776 & SID-117542: Mega menu fixed below navbar & non-focusable when hidden */
+section.headerSideBar {
+    left: 0 !important;
+    top: 108px;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 10000;
+}
+section.headerSideBar.active {
+    visibility: visible !important;
+    pointer-events: auto !important;
+}
+section.headerSideBar .close-btn {
+    border: none;
+}
+/* SID-114461: Sufficient contrast (>= 4.5:1) for header & mega menu links */
+.nav-a-megamenu:hover,
+.nav-a-megamenu:focus-visible,
+.nav-active {
+    background-image: none !important;
+    -webkit-background-clip: initial !important;
+    -webkit-text-fill-color: #005A82 !important;
+    color: #005A82 !important;
+}
+html,
+body {
+    overflow-x: clip;
+    max-width: 100%;
+}
+.mainmenu li:not(:nth-child(3)):not(:nth-child(6)) .nav-a-megamenu::after,
+.mainmenu li:not(:nth-child(3)):not(:nth-child(6)) .nav-active::after {
+    background-color: #006F9E !important;
+}
+.mainmenu li:nth-child(3) .nav-a-megamenu::after,
+.mainmenu li:nth-child(6) .nav-a-megamenu::after,
+.mainmenu li:nth-child(3) .nav-active::after,
+.mainmenu li:nth-child(6) .nav-active::after {
+    background-color: transparent !important;
+}
+#fontSizeMenu button.dropdown-item:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+section.headerSideBar .megamenu-title {
+    color: #7CE8FF !important;
+}
+section.headerSideBar.active ul li a:hover,
+section.headerSideBar.active ul li a:focus-visible,
+section.headerSideBar ul.list-unstyled li.inner-menu ul li a:hover {
+    color: #FFF59D !important;
+    text-decoration: underline !important;
+}
+.megamenu-font-content button.dropdown-item,
+.megamenu-font-content a {
+    color: #1b1b1b !important;
+}
+/* SID-121697: Language submit button */
+.btn-lang-go {
+    font-size: 0.75rem;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    background: #006F9E;
+    color: #fff;
+    border: 1px solid #00557A;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 1.4;
+    flex-shrink: 0;
+}
+.btn-lang-go:hover {
+    background: #00557A;
+    color: #fff;
+}
+/* SID-114813: Prevent logo & menu overlap at 200% browser zoom / small viewports */
+@media (max-width: 1200px) {
+    .mainNavigation .rightMenu {
+        padding-right: 0 !important;
+        margin-right: 0 !important;
+        gap: 4px !important;
+    }
+    .mainNavigation #choose_lang.custom-select {
+        margin-right: 0 !important;
+        padding-right: 14px !important;
+        width: auto !important;
+        font-size: 13px !important;
+    }
+}
+@media (max-width: 1024px) {
+    .mainNavigation {
+        flex-wrap: nowrap !important;
+        gap: 0.25rem;
+        padding: 0.25rem 0.5rem;
+    }
+    .mainNavigation .logo {
+        width: auto !important;
+        flex: 0 0 auto !important;
+        min-width: 0;
+        max-width: none !important;
+    }
+    .mainNavigation .logo a.navbar-brand:first-child {
+        padding-right: 0.25rem !important;
+        margin-right: 0 !important;
+    }
+    .mainNavigation .logo img.mainLogo {
+        max-width: 100%;
+        width: 120px !important;
+        max-height: 2.75rem;
+        height: auto;
+    }
+    .mainNavigation .MainMenu {
+        width: auto !important;
+        flex: 0 0 auto !important;
+        position: static !important;
+        gap: 0.2rem;
+    }
+    .mainNavigation .hamburger {
+        margin: 4px !important;
+        width: 28px !important;
+    }
+    .menuPart {
+        position: static !important;
+        transform: none !important;
+        width: auto !important;
+        top: auto !important;
+        left: auto !important;
+        align-items: center !important;
+    }
+    .mobile-menu-hamburger {
+        position: static !important;
+        float: none !important;
+        top: auto !important;
+        left: auto !important;
+        padding: 0.2rem 0.3rem !important;
+        font-size: 1.35rem !important;
+        line-height: 1;
+        color: #111;
+    }
+         .mobile-menu,
+    #mobileMainMenu {
+        position: absolute !important;
+        top: 100% !important;
+        bottom: auto !important;
+        left: 36px !important;
+        right: auto !important;
+        transform: none !important;
+        width: min(18.5rem, calc(100vw - 48px)) !important;
+        max-width: calc(100vw - 48px) !important;
+        max-height: calc(100vh - 95px) !important;
+        overflow-y: auto !important;
+        padding: 0.35rem 0.6rem !important;
+        margin: 0 !important;
+        gap: 0 !important;
+        z-index: 999999 !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    }
+    .mobile-menu > li.nav-item {
+        width: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+        border-bottom: 1px solid #eef1f4;
+    }
+    .mobile-menu > li.nav-item:last-child {
+        border-bottom: 0;
+    }
+    .mobile-menu > li.nav-item > .nav-link.nav-a-megamenu {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        font-size: 0.875rem !important;
+        line-height: 1.3 !important;
+        padding: 0.42rem 0.5rem !important;
+        margin: 0 !important;
+    }
+    .mobile-menu > li.nav-item > .dropdown-menu.show {
+        position: static !important;
+        float: none !important;
+        width: 100% !important;
+            inset: auto !important;
+        transform: none !important;
+        margin: 0 0 0.35rem 0 !important;
+        padding: 0.25rem 0 0.25rem 0.75rem !important;
+        box-shadow: none !important;
+        border: 0 !important;
+        background: #f8f9fa;
+    }
+    .mobile-menu > li.nav-item > .dropdown-menu.show li a {
+        font-size: 0.82rem !important;
+        line-height: 1.3 !important;
+        padding: 0.32rem 0.5rem !important;
+        margin: 0 !important;
+    }
+    .mobile-menu > li.nav-item > .nav-link.nav-a-megamenu::after {
+        position: static !important;
+        margin: 0 0 0 0.75rem !important;
+        top: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+        width: 7px !important;
+        height: 7px !important;
+        background-color: transparent !important;
+        border: 0 !important;
+        border-right: 2px solid currentColor !important;
+        border-bottom: 2px solid currentColor !important;
+        transform: rotate(45deg) !important;
+        flex-shrink: 0;
+    }
+    .mobile-menu > li.nav-item > .nav-link.nav-a-megamenu:not(.dropdown-toggle)::after {
+        display: none !important;
+    }
+    .mainNavigation .search-and-language {
+        width: auto !important;
+        flex: 1 1 auto !important;
+        justify-content: center !important;
+        gap: 0.25rem;
+    }
+}
+@media (max-width: 991.98px) {
+    .mobile-menu-hamburger {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-height: 28px;
+    }
+    .mobile-menu-hamburger svg {
+        display: block;
+    }
+}
+@media (max-width: 576px) {
+    .mainNavigation {
+        gap: 2px !important;
+        padding: 4px 6px !important;
+    }
+    .mainNavigation .logo img.mainLogo {
+        width: 98px !important;
+        max-width: 98px !important;
+        height: auto !important;
+    }
+    .mainNavigation .search-and-language {
+        gap: 4px !important;
+    }
+    .mainNavigation .searchBar {
+        width: auto !important;
+        margin: 0 !important;
+    }
+    .mainNavigation .searchBar .search-icon {
+        padding: 2px 4px !important;
+        font-size: 15px !important;
+    }
+    .mainNavigation #choose_lang.custom-select {
+        font-size: 12px !important;
+        padding-left: 0 !important;
+        padding-right: 13px !important;
+        background-size: 8px !important;
+    }
+    .mainNavigation .btn-lang-go {
+        font-size: 11px !important;
+        padding: 2px 6px !important;
+    }
+    .mainNavigation .megamenu-font .dropbtn {
+        padding: 0 2px !important;
+    }
+    .mainNavigation .megamenu-font .dropbtn img {
+        width: 22px !important;
+        height: auto !important;
+    }
+    .mainNavigation .hamburger {
+        width: 24px !important;
+        margin: 2px 0 2px 4px !important;
+    }
+    .mobile-menu-hamburger {
+        padding: 0 2px !important;
+        font-size: 1.15rem !important;
+    }
+}
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .mainNavigation .logo {
+        flex: 0 1 auto !important;
+        min-width: 0;
+    }
+    .mainNavigation .MainMenu {
+        flex: 1 1 auto !important;
+        min-width: 0;
+        width: auto !important;
+    }
+    .mainNavigation .search-and-language {
+        flex: 0 0 auto !important;
+        width: auto !important;
+    }
+}
+/* High-contrast focus indicators across header & footer */
+header a:focus-visible, header button:focus-visible, header select:focus-visible, header input:focus-visible,
+footer a:focus-visible, footer button:focus-visible {
+    outline: 3px solid #000 !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 4px #fff !important;
+}
 </style>
+
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
+    /* SID-114443: Ensure <html> always has a lang attribute on every page */
+    if (!document.documentElement.getAttribute('lang')) {
+        document.documentElement.setAttribute('lang', 'en');
+    }
+</script>
 
 
 <!-- Google tag (gtag.js) -->
 
 
 <!-- new code here -->
- <script nonce="SzAr3vib78HIK9Hw6KlzmQ=="
+ <script nonce="jTGkAl8SsGMx3m/l7aqrdA=="
     src="https://www.googletagmanager.com/gtag/js?id=G-YF7YJPYRR3"
     crossorigin="anonymous">
 </script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
@@ -2368,18 +2691,18 @@ img.img-fluid.gptw-badge {
 </script>
 
 <!-- Google tag 2 - G-HRMM7H0070 -->
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ=="
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA=="
     async
     src="https://www.googletagmanager.com/gtag/js?id=G-HRMM7H0070">
 </script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-HRMM7H0070');
 </script>
 
-<script type="text/javascript" nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script type="text/javascript" nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -2390,18 +2713,18 @@ img.img-fluid.gptw-badge {
 
 
 <header>
+<div class="sidbi-sticky-nav-wrap">
 <div class="main-top-bar">
       <!-- Top Bar -->
       <div class="container">
         <div class="skiptomain-content d-flex gap-2 justify-content-end align-items-center">
         <a href="#main-content" class="skip-link">
             Skip to Main Content        </a>
-        <button id="themeToggle" class="btn-toggle"><img src="https://www.sidbi.in/assets/front/images/mode.png" title="Small Industries Development Bank of India dark mode light mode" alt="Small Industries Development Bank of India dark mode light mode" width="20" height="20" class="img-fluid mainLogo"></button>
-        <!-- <button class="btn-toggle">Dark-Mode</button> -->
+        <button type="button" id="themeToggle" class="btn-toggle"><img src="https://www.sidbi.in/assets/front/images/mode.png" alt="Dark mode" width="20" height="20" class="img-fluid mainLogo"></button>
         </div>
     </div>
   </div>
-    <nav>
+    <nav aria-label="Primary Navigation">
         <div class="container
                             main-nav-container
                             p-0">
@@ -2415,178 +2738,22 @@ img.img-fluid.gptw-badge {
       loading="eager">
                    
                         <a class="navbar-brand" href="https://www.sidbi.in/en/index"><img src="https://www.sidbi.in/assets/front/images/enhi.jpg" title="Small Industries Development Bank of India" alt="Small Industries Development Bank of India" width="163" height="60" class="img-fluid mainLogo"></a>
-                        <!-- <a class="navbar-brand" href="https://amritmahotsav.nic.in/" target="_blank"><img src="https://www.sidbi.in/assets/front/images/logo_azad1 1.png" title="Small Industries Development Bank of India" alt="Small Industries Development Bank of India" width="106" height="60" class="img-fluid amritLogo"></a>
-                        <a class="navbar-brand" href="https://www.g20.org/en/" target="_blank"><img src="https://www.sidbi.in/assets/front/images/G20_India_2023_logo 1.png" title="g20 logo" alt="g20 logo" width="100" height="53" class="img-fluid g20-logo"></a> -->
                 
                 </div>
                 <div class="MainMenu col-8 mx-0 px-0 d-flex align-items-center justify-content-center top-main">
                    <div class="sideBarBtn nav-a-megamenu-burger">
-                            <button class="hamburger" aria-expanded="false">
-                                <img src="https://www.sidbi.in/assets/front/images/burger-menu-svgrepo-com.svg" alt="Hamburger menu" class="visually-hidden">
-                                <span></span>
-                                <small class="menu-text">&nbsp;</small>
+                            <button type="button" class="hamburger" aria-expanded="false" aria-controls="headerSideBar" aria-label="Hamburger Menu">
+                                <img src="https://www.sidbi.in/assets/front/images/burger-menu-svgrepo-com.svg" alt="" aria-hidden="true" class="visually-hidden">
+                                <span aria-hidden="true"></span>
+                                <small class="menu-text" aria-hidden="true">&nbsp;</small>
                             </button>
                   </div>
-                    <div class="menuPart cf">
-                         <span class="mobile-menu-hamburger d-sm-block d-lg-none">...</span>
-                       <ul class="mainmenu mobile-menu">
-    <li class="nav-item ">
-        <a class="nav-link nav-a-megamenu " 
-           href="https://www.sidbi.in/en/index" 
-                      >
-           Home        </a>
-
-            </li>
-    <li class="nav-item ">
-        <a class="nav-link nav-a-megamenu " 
-           href="https://www.sidbi.in/en/about" 
-                      >
-           About Us        </a>
-
-            </li>
-    <li class="nav-item dropdown">
-        <a class="nav-link nav-a-megamenu dropdown-toggle" 
-           href="https://www.sidbi.in/en/#" 
-                                 id="submenu-30"
-           data-bs-toggle="dropdown"
-           aria-expanded="false"
-           >
-           Loans        </a>
-
-                <ul class="dropdown-menu MSME-loan-content" aria-labelledby="submenu-30">
-                            <li><a href="https://www.sidbi.in/en/home-product" ><span>MSME Loans</span></a></li>
-                            <li><a href="https://www.sidbi.in/en/institutional-finance" ><span>Institutional Finance</span></a></li>
-                            <li><a href="https://www.sidbi.in/en/prayaas" ><span>PRAYAAS</span></a></li>
-                            <li><a href="https://www.sidbi.in/en/treds" ><span>TReDS</span></a></li>
-                    </ul>
-            </li>
-    <li class="nav-item ">
-        <a class="nav-link nav-a-megamenu " 
-           href="https://www.sidbi.in/en/fixed-scheme" 
-                      >
-           Fixed Deposit        </a>
-
-            </li>
-    <li class="nav-item ">
-        <a class="nav-link nav-a-megamenu " 
-           href="https://development.sidbi.in/microsites" 
-           target='_blank'           >
-           Promotional Initiatives        </a>
-
-            </li>
-    <li class="nav-item dropdown">
-        <a class="nav-link nav-a-megamenu dropdown-toggle" 
-           href="https://www.sidbi.in/en/" 
-                                 id="submenu-36"
-           data-bs-toggle="dropdown"
-           aria-expanded="false"
-           >
-           Ecosystem        </a>
-
-                <ul class="dropdown-menu MSME-loan-content" aria-labelledby="submenu-36">
-                            <li><a href="https://www.sidbi.in/en/ecosystem" ><span>Subsidiary Network</span></a></li>
-                            <li><a href="https://www.sidbivcf.in/en" target='_blank'><span>Fund of Funds</span></a></li>
-                    </ul>
-            </li>
-    <li class="nav-item ">
-        <a class="nav-link nav-a-megamenu " 
-           href="https://www.sidbi.in/en/online-enquiry" 
-                      >
-           Enquire Now        </a>
-
-            </li>
-</ul>
-                    </div>
-                </div>
-
-                <div class="search-and-language col-2 d-flex align-items-center justify-content-evenly px-0">
-
-                   
-                                 <div class="searchBar">
-                                    <div class="search-toggle">
-                                        <button class="search-icon icon-search" aria-label="Search">
-                                            <i class="fa fa-search" style="color:#000;"></i>
-                                        </button>
-                                        <button class="search-icon icon-close" aria-label="Close Search" style="display: none;">
-                                            <i class="fa fa-window-close" style="color:#000;"></i>
-                                        </button>
-                                    </div>
-                                    <div class="search-container">
-                                       <form action="https://www.sidbi.in/en/search" method="post">
-                                            <input type="text" autocomplete="off" name="q" id="search-terms" placeholder="Search terms...">
-                                            <input type="submit" name="submit" value="Go" class="search-icon">
-                                        </form>
-                                    </div>
-                                </div>
-
-                                
-                    <div class="rightMenu px-1">
-                        <select id="choose_lang" class="custom-select select-dropdown" aria-label="Choose Language">
-                            <option value="EN" selected>English</option>
-		<option value="HI" >Hindi</option>                        </select>
-                    </div>
-                    <!-- <div class="megamenu-font d-xl-block">
-                        <a class="dropbtn"><img src="https://www.sidbi.in/assets/front/images/megamenu_font.svg" alt="SIDBI Text Resize "></a>
-                        <div class="megamenu-font-content">
-                            <a href="javascript:void(0);" onclick="changeZoom('decrease')">A-</a>
-                            <a href="javascript:void(0);" onclick="resetZoom()" class="megamenu-font-A">A</a>
-                            <a href="javascript:void(0);" onclick="changeZoom('increase')">A+</a>
-                        </div>
-                    </div> -->
-
-                    <!-- added for accessnibility report focus and clickable by button -->
-
-                    <!-- <div class="megamenu-font d-xl-block">
-                        <a class="dropbtn"
-                        href="javascript:void(0);"
-                        role="button"
-                        aria-haspopup="true"
-                        aria-expanded="false"
-                        onclick="toggleFontMenu(this);">
-                            <img src="https://www.sidbi.in/assets/front/images/megamenu_font.svg" alt="Font size">
-                        </a>
-                        <div class="megamenu-font-content" hidden>
-                            <a href="javascript:void(0);" onclick="changeZoom('decrease')">A-</a>
-                            <a href="javascript:void(0);" onclick="resetZoom()" class="megamenu-font-A">A</a>
-                            <a href="javascript:void(0);" onclick="changeZoom('increase')">A+</a>
-                        </div>
-                    </div> -->
-
-
-                    <div class="megamenu-font d-xl-block dropdown">
-                        <button class="dropbtn dropdown-toggle" 
-                                    id="fontMenuToggle"
-                                    data-bs-toggle="dropdown"
-                                    aria-haspopup="true"
-                                    aria-expanded="false"
-                                    aria-controls="fontSizeMenu"
-                                    aria-label="Change font size">
-                                <img src="https://www.sidbi.in/assets/front/images/megamenu_fontincrease.png" alt="Font size control">
-                            </button>
-
-                            <ul class="dropdown-menu megamenu-font-content" id="fontSizeMenu" role="menu" aria-labelledby="fontMenuToggle">
-                                <li role="none"><button class="dropdown-item" role="menuitem" onclick="changeZoom('decrease')">A-</button></li>
-                                <li role="none"><button class="dropdown-item megamenu-font-A" role="menuitem" onclick="resetZoom()">A</button></li>
-                                <li role="none"><button class="dropdown-item" role="menuitem" onclick="changeZoom('increase')">A+</button></li>
-                            </ul>
-                    </div>
-
-
-                </div>
-            </div>
-            </div>
-    </nav>
-</header>
-<main>
-<section class="headerSideBar" id="headerSideBar">
-    <div class="container-fluid
-                          scrollbar">
-                          <h2 class="visually-hidden">Mega Menu</h2>
-        <div class="close-btn">
-            <i class="fa
-                              fa-times" aria-hidden="true">
-            </i>
-        </div>
+<section class="headerSideBar" id="headerSideBar" aria-label="Mega Menu" aria-hidden="true">
+    <div class="container-fluid scrollbar" tabindex="-1">
+        <h2 class="visually-hidden">Mega Menu</h2>
+        <button type="button" class="close-btn" aria-label="Close Mega Menu">
+            <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
 
         <div class="d-block
                             d-xl-flex
@@ -3063,6 +3230,131 @@ img.img-fluid.gptw-badge {
                     </div>
     </div>
 </section>
+                    <div class="menuPart cf">
+                         <button type="button" class="mobile-menu-hamburger d-sm-block d-lg-none border-0 bg-transparent" aria-label="Main Menu" aria-expanded="false" aria-controls="mobileMainMenu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="3" cy="9" r="1.7" fill="currentColor"/><circle cx="9" cy="9" r="1.7" fill="currentColor"/><circle cx="15" cy="9" r="1.7" fill="currentColor"/></svg></button>
+                       <ul class="mainmenu mobile-menu" id="mobileMainMenu">
+    <li class="nav-item ">
+        <a class="nav-link nav-a-megamenu " 
+           href="https://www.sidbi.in/en/index" 
+                      >
+           Home        </a>
+
+            </li>
+    <li class="nav-item ">
+        <a class="nav-link nav-a-megamenu " 
+           href="https://www.sidbi.in/en/about" 
+                      >
+           About Us        </a>
+
+            </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link nav-a-megamenu dropdown-toggle" 
+           href="https://www.sidbi.in/en/#" 
+                                 id="submenu-30"
+           data-bs-toggle="dropdown"
+           aria-expanded="false"
+           >
+           Loans        </a>
+
+                <ul class="dropdown-menu MSME-loan-content" aria-labelledby="submenu-30">
+                            <li><a href="https://www.sidbi.in/en/home-product" ><span>MSME Loans</span></a></li>
+                            <li><a href="https://www.sidbi.in/en/institutional-finance" ><span>Institutional Finance</span></a></li>
+                            <li><a href="https://www.sidbi.in/en/prayaas" ><span>PRAYAAS</span></a></li>
+                            <li><a href="https://www.sidbi.in/en/treds" ><span>TReDS</span></a></li>
+                    </ul>
+            </li>
+    <li class="nav-item ">
+        <a class="nav-link nav-a-megamenu " 
+           href="https://www.sidbi.in/en/fixed-scheme" 
+                      >
+           Fixed Deposit        </a>
+
+            </li>
+    <li class="nav-item ">
+        <a class="nav-link nav-a-megamenu " 
+           href="https://development.sidbi.in/microsites" 
+           target='_blank'           >
+           Promotional Initiatives        </a>
+
+            </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link nav-a-megamenu dropdown-toggle" 
+           href="https://www.sidbi.in/en/" 
+                                 id="submenu-36"
+           data-bs-toggle="dropdown"
+           aria-expanded="false"
+           >
+           Ecosystem        </a>
+
+                <ul class="dropdown-menu MSME-loan-content" aria-labelledby="submenu-36">
+                            <li><a href="https://www.sidbi.in/en/ecosystem" ><span>Subsidiary Network</span></a></li>
+                            <li><a href="https://www.sidbivcf.in/en" target='_blank'><span>Fund of Funds</span></a></li>
+                    </ul>
+            </li>
+    <li class="nav-item ">
+        <a class="nav-link nav-a-megamenu " 
+           href="https://www.sidbi.in/en/online-enquiry" 
+                      >
+           Enquire Now        </a>
+
+            </li>
+</ul>
+                    </div>
+                </div>
+
+                <div class="search-and-language col-2 d-flex align-items-center justify-content-evenly px-0">
+
+                   
+                                 <div class="searchBar">
+                                    <div class="search-toggle" aria-expanded="false">
+                                        <button type="button" class="search-icon icon-search" aria-label="Search">
+                                            <i class="fa fa-search" aria-hidden="true" style="color:#000;"></i>
+                                        </button>
+                                        <button type="button" class="search-icon icon-close" aria-label="Close Search" style="display: none;">
+                                            <i class="fa fa-window-close" aria-hidden="true" style="color:#000;"></i>
+                                        </button>
+                                    </div>
+                                    <div class="search-container">
+                                       <form action="https://www.sidbi.in/en/search" method="post">
+                                            <input type="text" autocomplete="off" name="q" id="search-terms" placeholder="Search terms..." aria-label="Search terms">
+                                            <input type="submit" name="submit" value="Go" class="search-icon" aria-label="Submit Search">
+                                        </form>
+                                    </div>
+                                </div>
+
+                                
+                    <div class="rightMenu px-1 d-flex align-items-center gap-1">
+                        <select id="choose_lang" class="custom-select select-dropdown" aria-label="Choose Language">
+                            <option value="EN" selected>English</option>
+		<option value="HI" >Hindi</option>                        </select>
+                        <button type="button" id="applyLangBtn" class="btn-lang-go">Go <span class="visually-hidden">- Apply selected language</span></button>
+                    </div>
+
+
+                    <div class="megamenu-font d-xl-block dropdown">
+                        <button type="button" class="dropbtn dropdown-toggle" 
+                                    id="fontMenuToggle"
+                                    data-bs-toggle="dropdown"
+                                    aria-haspopup="true"
+                                    aria-expanded="false"
+                                    aria-controls="fontSizeMenu"
+                                    aria-label="Change font size">
+                                <img src="https://www.sidbi.in/assets/front/images/megamenu_fontincrease.png" alt="" aria-hidden="true">
+                            </button>
+
+                            <ul class="dropdown-menu megamenu-font-content" id="fontSizeMenu" role="menu" aria-labelledby="fontMenuToggle">
+                                <li role="none"><button type="button" class="dropdown-item" aria-label="Decrease Font Size" role="menuitem" data-zoom-action="decrease">A-</button></li>
+                                <li role="none"><button type="button" class="dropdown-item megamenu-font-A" aria-label="Normal Font Size" role="menuitem" data-zoom-action="reset">A</button></li>
+                                <li role="none"><button type="button" class="dropdown-item" aria-label="Increase Font Size" role="menuitem" data-zoom-action="increase">A+</button></li>
+                            </ul>
+                    </div>
+
+
+                </div>
+            </div>
+            </div>
+    </nav>
+</div>
 <div class="top-bar">
     <div class="container
                           p-2
@@ -3070,8 +3362,8 @@ img.img-fluid.gptw-badge {
                           justify-content-between">
                           <div class="d-flex align-items-center">
     <a href="https://wa.me/918693033333?text=Hello%20there!" target="_blank" class="whatsapp-link" aria-label="Contact us on WhatsApp at +91 86930 33333">
-        <div>
-            <svg class="top-whatsapp-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+        <div aria-hidden="true">
+            <svg class="top-whatsapp-icon" aria-hidden="true" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
                 <g clip-path="url(#clip0_6_963)">
                     <path fill-rule="evenodd" clip-rule="evenodd"
                           d="M12.3875 11.1691C12.009 11.3238 11.7672 11.9164 11.5219 12.2191C11.3961 12.3742 11.2461 12.3984 11.0527 12.3207C9.63204 11.7547 8.54298 10.8066 7.759 9.49922C7.62618 9.29648 7.65001 9.13633 7.81017 8.94805C8.04689 8.66914 8.34454 8.35234 8.40861 7.97656C8.55079 7.14531 7.46408 6.5668 6.02892 5.73516C1.89923 9.10039 12.918 18.0258 14.9067 13.1984C15.4692 11.8301 13.0149 10.9121 12.3875 11.1691ZM10 18.2531C8.53947 18.2531 7.10236 17.8648 5.84415 17.1297C5.6422 17.0113 5.39806 16.9801 5.17228 17.0414L2.43829 17.7918L3.39064 15.6938C3.52033 15.4082 3.48712 15.0758 3.30392 14.8219C2.28517 13.4098 1.7465 11.7426 1.7465 10C1.7465 5.44883 5.44884 1.74648 10 1.74648C14.5512 1.74648 18.2531 5.44883 18.2531 10C18.2531 14.5508 14.5508 18.2531 10 18.2531ZM10 0C4.48595 0 0 4.48594 0 10C0 11.9398 0.550794 13.8027 1.59728 15.4195L0.078138 18.7652C-0.0620964 19.0742 -0.0109245 19.4359 0.208607 19.6934C0.377357 19.8906 0.621497 20 0.873451 20C1.43673 20 4.50822 19.0348 5.28986 18.8203C6.73478 19.5934 8.35548 20 10 20C15.5137 20 20 15.5137 20 10C20 4.48594 15.5137 0 10 0Z"
@@ -3091,9 +3383,9 @@ img.img-fluid.gptw-badge {
 </div>
 
         <div class="d-flex align-items-center">
-            <div>
-                <a>
-                    <svg class="top-whatsapp-icon" viewBox="0
+            <div aria-hidden="true">
+                <span>
+                    <svg class="top-whatsapp-icon" aria-hidden="true" viewBox="0
                                   0
                                   20
                                   20" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -3309,7 +3601,7 @@ img.img-fluid.gptw-badge {
                             </clipPath>
                         </defs>
                     </svg>
-                </a>
+                </span>
             </div>
             <div class="ms-2">
                 <span class="top-nav-contact" data-translate="toll">
@@ -3318,12 +3610,24 @@ img.img-fluid.gptw-badge {
         </div>
     </div>
 </div>
+</header>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
+    (function () {
+        function syncTopBarOffset() {
+            var navWrap = document.querySelector('.sidbi-sticky-nav-wrap');
+            var topBar = document.querySelector('header .top-bar');
+            if (navWrap && topBar) {
+                topBar.style.marginTop = navWrap.offsetHeight + 'px';
+            }
+        }
+        syncTopBarOffset();
+        window.addEventListener('resize', syncTopBarOffset);
+        window.addEventListener('load', syncTopBarOffset);
+    })();
+</script>
+<main id="main-content" tabindex="-1">
 
-<div id="main-content">
-
-</div>
-
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     $(document).ready(function() {
         $('.about-mega-menu a').on('click', function() {
             $(".headerSideBar").removeClass('active');
@@ -3331,10 +3635,9 @@ img.img-fluid.gptw-badge {
             $(".menu-btn a").toggleClass('btn-open').toggleClass('btn-close');
         });
 
-        //LANGUAGE CONVERSION
-        $('#choose_lang').on('change', function() {
-            //    var lang1= document.getElementById('choose_lang').value;
-            var lang = $(this).val();
+        // LANGUAGE CONVERSION (SID-121697: initiate redirect only on explicit submit button activation)
+        $('#applyLangBtn').on('click', function() {
+            var lang = $('#choose_lang').val();
             var currentURL = window.location.href;
             var newURL;
 
@@ -3346,7 +3649,7 @@ img.img-fluid.gptw-badge {
             } else {
                 // If language prefix not found in URL, add it
                 var pathIndex = currentURL.indexOf('/', 8); // Start searching after 'https://'
-                newURL = currentURL.substring(0, pathIndex) + '/' + lang + currentURL.substring(pathIndex);
+                newURL = currentURL.substring(0, pathIndex) + '/' + lang.toLowerCase() + currentURL.substring(pathIndex);
             }
 
             $.ajax({
@@ -3358,7 +3661,6 @@ img.img-fluid.gptw-badge {
                 success: function(data) {
                     // Redirect to the new URL
                     window.location.href = newURL;
-                    // location.reload();
                 }
             });
         });
@@ -3390,7 +3692,7 @@ img.img-fluid.gptw-badge {
     });
 </script>
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     document.addEventListener("DOMContentLoaded", function() {
         // Get the current URL
         const currentUrl = window.location.href;
@@ -3417,10 +3719,16 @@ img.img-fluid.gptw-badge {
 
 <!-- for top header and skip to main content -->
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     document.addEventListener("DOMContentLoaded", function () {
         const btn = document.querySelector(".btn-toggle");
-        const prefersDarkScheme = window.matchMedia("(prefers-color-scheme: dark)");
+        const themeImg = btn ? btn.querySelector("img") : null;
+        const updateThemeAlt = () => {
+            if (!themeImg) return;
+            const isDark = document.body.classList.contains("dark-theme");
+            // SID-114569: Update alt text to reflect current toggle target ("Dark mode" / "Light mode")
+            themeImg.setAttribute("alt", isDark ? "Light mode" : "Dark mode");
+        };
 
         // Check localStorage for user preference
         const currentTheme = localStorage.getItem("theme");
@@ -3430,38 +3738,31 @@ img.img-fluid.gptw-badge {
         } else if (currentTheme === "light") {
             document.body.classList.add("light-theme");
         }
+        updateThemeAlt();
 
-        btn.addEventListener("click", function () {
-            let theme;
-            
-            if (document.body.classList.contains("dark-theme")) {
-                document.body.classList.remove("dark-theme");
-                document.body.classList.add("light-theme");
-                theme = "light";
-            } else {
-                document.body.classList.remove("light-theme");
-                document.body.classList.add("dark-theme");
-                theme = "dark";
-            }
+        if (btn) {
+            btn.addEventListener("click", function () {
+                let theme;
+                
+                if (document.body.classList.contains("dark-theme")) {
+                    document.body.classList.remove("dark-theme");
+                    document.body.classList.add("light-theme");
+                    theme = "light";
+                } else {
+                    document.body.classList.remove("light-theme");
+                    document.body.classList.add("dark-theme");
+                    theme = "dark";
+                }
 
-            localStorage.setItem("theme", theme);
-        });
+                localStorage.setItem("theme", theme);
+                updateThemeAlt();
+            });
+        }
     });
-</script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
-    document.addEventListener('DOMContentLoaded', function () {
-    const hamburgerBtn = document.querySelector('.hamburger');
-
-    hamburgerBtn.addEventListener('click', function () {
-        const isExpanded = this.getAttribute('aria-expanded') === 'true';
-        this.setAttribute('aria-expanded', String(!isExpanded));
-    });
-});
-
 </script>
 
 <!-- added for accessnibility report focus and clickable by button -->
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     function toggleFontMenu(button) {
     const content = button.nextElementSibling;
     const isExpanded = button.getAttribute("aria-expanded") === "true";
@@ -3472,18 +3773,100 @@ img.img-fluid.gptw-badge {
 
 </script>
 
-<!-- by gs for increse and decrese font -->
+<!-- by gs for increse and decrese font (CSP-safe & works on all pages) -->
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener("DOMContentLoaded", () => {
     const toggleBtn = document.getElementById("fontMenuToggle");
     const menu = document.getElementById("fontSizeMenu");
-    const items = menu.querySelectorAll("button.dropdown-item");
-    const bsDropdown = new bootstrap.Dropdown(toggleBtn);
+    if (!toggleBtn || !menu) return;
 
-    // Show dropdown on focus
-    // toggleBtn.addEventListener("focus", () => bsDropdown.show());
-    
+    const items = menu.querySelectorAll("button.dropdown-item");
+    const bsDropdown = (typeof bootstrap !== "undefined" && bootstrap.Dropdown)
+        ? bootstrap.Dropdown.getOrCreateInstance(toggleBtn)
+        : null;
+
+    // Bounded text-size scaler (-2 steps down to +2 steps up, no horizontal scrollbar)
+    const minStep = -2;
+    const maxStep = 2;
+    const stepScale = 0.08; // 84%, 92%, 100%, 108%, 116%
+    let fontStep = parseInt(sessionStorage.getItem("sidbiFontStep") || "0", 10);
+    if (isNaN(fontStep) || fontStep < minStep || fontStep > maxStep) {
+        fontStep = 0;
+    }
+
+    const updateButtonStates = () => {
+        items.forEach((btn) => {
+            const action = btn.getAttribute("data-zoom-action");
+            if (action === "decrease") {
+                btn.disabled = fontStep <= minStep;
+                btn.setAttribute("aria-disabled", fontStep <= minStep ? "true" : "false");
+            } else if (action === "increase") {
+                btn.disabled = fontStep >= maxStep;
+                btn.setAttribute("aria-disabled", fontStep >= maxStep ? "true" : "false");
+            } else if (action === "reset") {
+                btn.disabled = fontStep === 0;
+                btn.setAttribute("aria-disabled", fontStep === 0 ? "true" : "false");
+            }
+        });
+    };
+
+    const applyFontScale = (newStep) => {
+        fontStep = Math.max(minStep, Math.min(maxStep, newStep));
+        sessionStorage.setItem("sidbiFontStep", String(fontStep));
+        const factor = 1 + fontStep * stepScale;
+
+        const targets = document.querySelectorAll(
+            "main h1, main h2, main h3, main h4, main h5, main h6, main p, main a, main li, main td, main th, main span, main small, main strong, main label, main button, " +
+            "footer h1, footer h2, footer h3, footer p, footer a, footer li, footer span, footer small, " +
+            "header .top-bar span, header .top-bar a, #headerSideBar a, #headerSideBar h3"
+        );
+
+        targets.forEach((el) => {
+            if (el.closest(".visually-hidden") || el.classList.contains("fa") || el.classList.contains("fab") || el.classList.contains("fas") || el.classList.contains("far")) {
+                return;
+            }
+            if (!el.dataset.origFontSize) {
+                const computed = parseFloat(window.getComputedStyle(el).fontSize);
+                if (computed > 0) {
+                    el.dataset.origFontSize = String(computed);
+                }
+            }
+            if (fontStep === 0) {
+                el.style.fontSize = "";
+            } else if (el.dataset.origFontSize) {
+                const orig = parseFloat(el.dataset.origFontSize);
+                el.style.fontSize = (orig * factor).toFixed(2) + "px";
+            }
+        });
+
+        const navWrap = document.querySelector(".sidbi-sticky-nav-wrap");
+        const topBar = document.querySelector("header .top-bar");
+        if (navWrap && topBar) {
+            topBar.style.marginTop = navWrap.offsetHeight + "px";
+        }
+        updateButtonStates();
+    };
+
+    if (fontStep !== 0) {
+        applyFontScale(fontStep);
+    } else {
+        updateButtonStates();
+    }
+
+    items.forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const action = btn.getAttribute("data-zoom-action");
+            if (action === "decrease" && fontStep > minStep) {
+                applyFontScale(fontStep - 1);
+            } else if (action === "increase" && fontStep < maxStep) {
+                applyFontScale(fontStep + 1);
+            } else if (action === "reset") {
+                applyFontScale(0);
+            }
+        });
+    });
 
     // Close dropdown on escape or click outside
     menu.addEventListener("keydown", (e) => {
@@ -3499,13 +3882,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 items[(currentIndex - 1 + items.length) % items.length].focus();
                 break;
             case "Escape":
-                bsDropdown.hide();
+                if (bsDropdown) bsDropdown.hide();
                 toggleBtn.focus();
                 break;
             case "Tab":
-                // Close dropdown if focus leaves
                 setTimeout(() => {
-                    if (!menu.contains(document.activeElement)) {
+                    if (!menu.contains(document.activeElement) && bsDropdown) {
                         bsDropdown.hide();
                     }
                 }, 100);
@@ -3516,7 +3898,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Close on focusout completely
     menu.addEventListener("focusout", () => {
         setTimeout(() => {
-            if (!menu.contains(document.activeElement) && !toggleBtn.contains(document.activeElement)) {
+            if (!menu.contains(document.activeElement) && !toggleBtn.contains(document.activeElement) && bsDropdown) {
                 bsDropdown.hide();
             }
         }, 150);
@@ -3528,7 +3910,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 <!-- for search  -->
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener("DOMContentLoaded", function () {
     const searchBar = document.querySelector(".searchBar");
     const searchToggle = searchBar.querySelector(".search-toggle");
@@ -3573,15 +3955,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
-        console.log("Escape key detected");
-        //  debugger;
+        const searchToggleEl = document.querySelector(".search-toggle");
+        const isExpanded = searchToggleEl && searchToggleEl.getAttribute("aria-expanded") === "true";
 
-        const searchToggle = document.querySelector(".search-toggle");
-        const isExpanded = searchToggle.getAttribute("aria-expanded") === "true";
-
-        if (searchToggle && isExpanded) {
-            console.log("search-toggle is expanded, hiding searchContainer");
+        if (searchToggleEl && isExpanded) {
             hideSearch();
+            if (searchOpenBtn) searchOpenBtn.focus();
         }
     }
 });
@@ -3617,81 +3996,107 @@ document.addEventListener("keydown", function (e) {
 
 
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener("DOMContentLoaded", () => {
     const hamburgerBtn = document.querySelector(".sideBarBtn .hamburger");
     const headerSideBar = document.getElementById("headerSideBar");
     const closeBtn = document.querySelector(".headerSideBar .close-btn");
+    const scrollbarContainer = headerSideBar ? headerSideBar.querySelector(".scrollbar") : null;
+    const navEl = document.querySelector("header nav");
+
+    const positionSidebarBelowNav = () => {
+        if (headerSideBar && navEl) {
+            headerSideBar.style.top = Math.round(navEl.getBoundingClientRect().bottom) + "px";
+        }
+    };
 
     const toggleSidebarAccessibility = (isOpen) => {
-        // Toggle aria-hidden
+        if (!headerSideBar) return;
         headerSideBar.setAttribute("aria-hidden", isOpen ? "false" : "true");
+        if (hamburgerBtn) {
+            hamburgerBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        }
 
-        // Toggle tabindex on all anchor tags inside headerSideBar
-        const sidebarLinks = headerSideBar.querySelectorAll("a");
-       const links = headerSideBar.querySelectorAll("a");
-        links.forEach(link => {
-            link.setAttribute("tabindex", isOpen ? "0" : "-1");
+        // SID-117542: Add tabindex="-1" to .scrollbar when collapsed, remove when expanded
+        if (scrollbarContainer) {
+            if (isOpen) {
+                scrollbarContainer.removeAttribute("tabindex");
+            } else {
+                scrollbarContainer.setAttribute("tabindex", "-1");
+            }
+        }
+
+        if (isOpen) {
+            positionSidebarBelowNav();
+        }
+
+        const focusables = headerSideBar.querySelectorAll("a, button");
+        focusables.forEach(el => {
+            el.setAttribute("tabindex", isOpen ? "0" : "-1");
         });
     };
     
     // Load toggleSidebarAccessibility on initial load
     toggleSidebarAccessibility(false);
-
-    // MutationObserver to watch for class "active" on sidebar
-    const observer = new MutationObserver(() => {
-        const isOpen = headerSideBar.classList.contains("active");
-        toggleSidebarAccessibility(isOpen);
+    window.addEventListener("resize", () => {
+        if (headerSideBar && headerSideBar.classList.contains("active")) {
+            positionSidebarBelowNav();
+        }
     });
 
-    observer.observe(headerSideBar, { attributes: true, attributeFilter: ["class"] });
+    // MutationObserver to watch for class "active" on sidebar
+    if (headerSideBar) {
+        const observer = new MutationObserver(() => {
+            const isOpen = headerSideBar.classList.contains("active");
+            toggleSidebarAccessibility(isOpen);
+        });
+        observer.observe(headerSideBar, { attributes: true, attributeFilter: ["class"] });
+    }
 
-    // Optional: click on close button (supports keyboard nav)
+    // Close button returns focus cleanly to hamburger trigger
     if (closeBtn) {
         closeBtn.addEventListener("click", () => {
-            hamburgerBtn.setAttribute("aria-expanded", "false");
-            const firstMenuLink = document.querySelector(".menuPart a");
-            if (firstMenuLink) firstMenuLink.focus();
+            setTimeout(() => {
+                if (hamburgerBtn) hamburgerBtn.focus();
+            }, 50);
         });
     }
 
-    // Also update aria-expanded on hamburger toggle
-    hamburgerBtn.addEventListener("click", () => {
-        const isNowOpen = !headerSideBar.classList.contains("active");
-        hamburgerBtn.setAttribute("aria-expanded", isNowOpen ? "true" : "false");
-    });
-
     // ESC key closes sidebar and restores focus
     document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && headerSideBar.classList.contains("active")) {
-            document.querySelector(".headerSideBar .close-btn").click();
+        if (!headerSideBar || !headerSideBar.classList.contains("active")) return;
+
+        if (e.key === "Escape") {
+            if (closeBtn) closeBtn.click();
+            return;
         }
-        // Trap focus between sidebar links and hamburger
-if (e.key === "Tab" && headerSideBar.classList.contains("active")) {
-    const focusableElements = headerSideBar.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
-    const visibleFocusable = Array.from(focusableElements).filter(el => el.offsetParent !== null);
-    const first = visibleFocusable[0];
-    const last = visibleFocusable[visibleFocusable.length - 1];
 
-    if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        hamburgerBtn.focus(); // Loop backward to hamburger
-    } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        hamburgerBtn.focus(); // Loop forward to hamburger
-    } else if (!e.shiftKey && document.activeElement === hamburgerBtn) {
-        e.preventDefault();
-        first.focus(); // Loop back to first link
-    }
-}
+        // Trap focus between sidebar links/close button and hamburger
+        if (e.key === "Tab") {
+            const focusableElements = headerSideBar.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+            const visibleFocusable = Array.from(focusableElements).filter(el => el.offsetParent !== null);
+            if (!visibleFocusable.length) return;
+            const first = visibleFocusable[0];
+            const last = visibleFocusable[visibleFocusable.length - 1];
 
+            if (e.shiftKey && document.activeElement === first && hamburgerBtn) {
+                e.preventDefault();
+                hamburgerBtn.focus();
+            } else if (!e.shiftKey && document.activeElement === last && hamburgerBtn) {
+                e.preventDefault();
+                hamburgerBtn.focus();
+            } else if (!e.shiftKey && document.activeElement === hamburgerBtn) {
+                e.preventDefault();
+                first.focus();
+            }
+        }
     });
 });
 </script>
 
 <!-- for menu accebility -->
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
                         document.addEventListener('DOMContentLoaded', function() {
     // Get all dropdown menu buttons
     const dropdownMenus = document.querySelectorAll('.nav-a-megamenu[aria-expanded]');
@@ -3720,23 +4125,30 @@ if (e.key === "Tab" && headerSideBar.classList.contains("active")) {
 });
                     </script>
 
-                    <!-- by er for menu  on mobile  -->
+                    <!-- by er for menu  on mobile (SID-117596 & SID-117591) -->
 
-                     <script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+                     <script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener('DOMContentLoaded', function () {
   const hamburger = document.querySelector('.mobile-menu-hamburger');
   const menu = document.querySelector('.mainmenu.mobile-menu');
+  if (!hamburger || !menu) return;
+
+  const setMobileMenuState = (open) => {
+    menu.style.visibility = open ? 'visible' : 'hidden';
+    menu.style.opacity = open ? '1' : '0';
+    menu.style.pointerEvents = open ? 'auto' : 'none';
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
 
   hamburger.addEventListener('click', function () {
-    // Toggle visibility instead of display
-    if (menu.style.visibility === 'hidden' || menu.style.visibility === '') {
-      menu.style.visibility = 'visible';
-      menu.style.opacity = '1';
-      menu.style.pointerEvents = 'auto';
-    } else {
-      menu.style.visibility = 'hidden';
-      menu.style.opacity = '0';
-      menu.style.pointerEvents = 'none';
+    const isCurrentlyOpen = hamburger.getAttribute('aria-expanded') === 'true';
+    setMobileMenuState(!isCurrentlyOpen);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && hamburger.getAttribute('aria-expanded') === 'true') {
+      setMobileMenuState(false);
+      hamburger.focus();
     }
   });
 });
@@ -3744,7 +4156,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <!-- for home page slider by tab key foucs -->
  
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 $(function() {
     // Enhanced Owl Carousel with complete accessibility support
     var owl = $(".owl-carousel");
@@ -4862,7 +5274,7 @@ $(function() {
         });
     </script> -->
 
-    <script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+    <script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
         $(document).ready(function() {
             $('.carousel').carousel();
         });
@@ -4966,7 +5378,7 @@ $(function() {
         $(".owl-carousel").trigger('refresh.owl.carousel');
     }
 </script> -->
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     $(function () {
         // Initialize Owl Carousel
         var owl = $(".owl-carousel");
@@ -5303,7 +5715,7 @@ $(function() {
 </div> -->
 
 <!-- Script -->
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
   window.onload = function () {
     const welcomeBanner = document.getElementById("welcomeBanner");
     const welcomeCloseButton = document.getElementById("welcomeBannerCloseButton");
@@ -5529,11 +5941,11 @@ $(function() {
         </div>
         <div>
             <div class="d-flex gap-2 align-items-center">
-                <img src="https://www.sidbi.in/assets/front/images/telee.png" alt="telephone">
+                <img src="https://www.sidbi.in/assets/front/images/telee.png" alt="Telephone">
                 <span>0522-2288546 / 47 / 48 / 49, 0522-4259700</span>
             </div>
             <div class="d-flex mt-3 gap-2 align-items-center">
-                <img src="https://www.sidbi.in/assets/front/images/call.png" alt="mobile">
+                <img src="https://www.sidbi.in/assets/front/images/call.png" alt="Mobile">
                 <span>+91 86930 33333</span>
             </div>
         </div>
@@ -5548,14 +5960,14 @@ $(function() {
 
     <div>
         <div class="row">
-<div class="col-lg-5 col-md-12 col-sm-12"><!-- <h5>SIDBI Tower</h5> -->
+<div class="col-lg-5 col-md-12 col-sm-12">
 <ul class="list-unstyled contactDetails">
 <li class="d-flex align-items-baseline mt-2">
-<div class="footer-icon-main"><img src="../assets/front/images/map.png" alt="map-icon" ></div>
-<div class="footer-details-main "><span data-translate="address">15, Ashok Marg, Lucknow - 226001, Uttar Pradesh</span></div>
+<div class="footer-icon-main"><img src="../assets/front/images/map.png" alt="Location" ></div>
+<div class="footer-details-main"><span data-translate="address">15, Ashok Marg, Lucknow - 226001, Uttar Pradesh</span></div>
 </li>
 <li class="d-flex align-items-baseline mt-4">
-<div class="footer-icon-main"><img src="../assets/front/images/telee.png" alt="telephone-bottom-footer-icon" ></div>
+<div class="footer-icon-main"><img src="../assets/front/images/telee.png" alt="Telephone" ></div>
 <div class="footer-details-main">
 <p>0522-2288546 / 47 / 48 / 49, 0522-4259700</p>
 </div>
@@ -5567,22 +5979,22 @@ $(function() {
              alt="Great Place to Work Certified AUG 2025-AUG 2026, India" 
              style="max-width:90px;" />
         <div class="footer-social-icons">
-            <a href="https://www.facebook.com/SIDBIOfficial/" target="_blank">
-                <i class="fab fa-facebook"></i>
+            <a href="https://www.facebook.com/SIDBIOfficial/" target="_blank" aria-label="Facebook (Opens in new tab)">
+                <i class="fab fa-facebook" aria-hidden="true"></i>
             </a>
-            <a href="https://twitter.com/sidbiofficial" target="_blank" style="color:#fff;">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#ffffff" viewBox="0 0 16 16">
+            <a href="https://twitter.com/sidbiofficial" target="_blank" style="color:#fff;" aria-label="X (Twitter) (Opens in new tab)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#ffffff" viewBox="0 0 16 16" aria-hidden="true">
                     <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"/>
                 </svg>
             </a>
-            <a href="https://www.youtube.com/channel/UCFp0C2eaU3QQSGbrMK-AU8w" target="_blank">
-                <i class="fab fa-youtube"></i>
+            <a href="https://www.youtube.com/channel/UCFp0C2eaU3QQSGbrMK-AU8w" target="_blank" aria-label="YouTube (Opens in new tab)">
+                <i class="fab fa-youtube" aria-hidden="true"></i>
             </a>
-            <a href="https://www.instagram.com/sidbiofficial/" target="_blank">
-                <i class="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/sidbiofficial/" target="_blank" aria-label="Instagram (Opens in new tab)">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
             </a>
-            <a href="https://www.linkedin.com/company/sidbi-small-industries-development-bank-of-india-" target="_blank">
-                <i class="fab fa-linkedin"></i>
+            <a href="https://www.linkedin.com/company/sidbi-small-industries-development-bank-of-india-" target="_blank" aria-label="LinkedIn (Opens in new tab)">
+                <i class="fab fa-linkedin" aria-hidden="true"></i>
             </a>
         </div>
     </li></ul>
@@ -5591,7 +6003,7 @@ $(function() {
 <div class="col-lg-7 col-md-12 col-sm-12">
 <ul class="list-unstyled footerNav footer-main-list">
 <li class="footer-group">
-<h3 class="footer-group-title visually-hidden">Quick Links</h3>
+<h2 class="footer-group-title visually-hidden">Quick Links</h2>
 <ul class="list-unstyled">
 <li><a href="https://sidbi.in/en/contact-us" data-translate="customer">Contact Us</a></li>
 <li><a href="https://sidbi.in/en/publication-and-reports" data-translate="reports">Publication And Reports</a></li>
@@ -5604,27 +6016,27 @@ $(function() {
 </ul>
 </li>
 <li class="footer-group">
-<h3 class="footer-group-title visually-hidden">About &amp; Resources</h3>
+<h2 class="footer-group-title visually-hidden">About &amp; Resources</h2>
 <ul class="list-unstyled">
 <li><a href="https://sidbi.in/en/about" data-translate="about">About us</a></li>
-<li><a href="https://retireeportal.sidbi.in" target="_blank" data-translate="retiree">Retiree Portal</a></li>
+<li><a href="https://retireeportal.sidbi.in" target="_blank" rel="noopener noreferrer" data-translate="retiree">Retiree Portal<span class="visually-hidden"> (Opens in new tab)</span></a></li>
 <li><a href="https://sidbi.in/en/rti-cell" data-translate="rti">RTI Cell</a></li>
 <li><a href="https://sidbi.in/en/tenders" data-translate="tenders">Tenders</a></li>
 <li><a href="https://sidbi.in/en/website-policy" data-translate="Website Policy">Website Policy</a></li>
 <li><a href="https://sidbi.in/en/feedback-forms" data-translate="Feedback Form">Feedback Form</a></li>
 <li><a href="https://sidbi.in/en/help" data-translate="help">Help</a></li>
-<li><a href="https://sidbi.in/en/complaints" data-translate="help">Customer Care &amp; Grievance Redressal</a></li>
-<li><a href="https://cms.rbi.org.in/cms/indexpage.html#eng" data-translate="help">RBI&rsquo;s complaint Portal</a></li>
-<li><a href="https://sachet.rbi.org.in/complaints/add" data-translate="help">Sachet Portal</a></li>
+<li><a href="https://sidbi.in/en/complaints" data-translate="complaints">Customer Care &amp; Grievance Redressal</a></li>
+<li><a href="https://cms.rbi.org.in/cms/indexpage.html#eng" data-translate="rbi-portal">RBI&rsquo;s complaint Portal</a></li>
+<li><a href="https://sachet.rbi.org.in/complaints/add" data-translate="sachet-portal">Sachet Portal</a></li>
 </ul>
 </li>
 <li class="footer-group">
-<h3 class="footer-group-title visually-hidden">Policies &amp; Legal</h3>
+<h2 class="footer-group-title visually-hidden">Policies &amp; Legal</h2>
 <ul class="list-unstyled">
 <li><a href="https://sidbi.in/en/terms-conditions" data-translate="terms">Terms &amp; Conditions</a></li>
-<li><a href="https://sidbi.in/en/list-of-partners" data-translate="terms">LSP List &amp; Activities</a></li>
-<li><a href="https://sidbi.in/en/digital-initiatives" data-translate="terms">Digital Lending Apps (DLAs)</a></li>
-<li><a href="https://sidbi.in/en/digital-initiatives" data-translate="terms">Digital Lending Products</a></li>
+<li><a href="https://sidbi.in/en/list-of-partners" data-translate="lsp-list">LSP List &amp; Activities</a></li>
+<li><a href="https://sidbi.in/en/digital-initiatives" data-translate="dla">Digital Lending Apps (DLAs)</a></li>
+<li><a href="https://sidbi.in/en/digital-initiatives" data-translate="dlp">Digital Lending Products</a></li>
 <li><a href="https://sidbi.in/en/privacy-policy" data-translate="privacy">Privacy Policy</a></li>
 <li><a href="https://sidbi.in/en/copyright-policy" data-translate="copyright-policy">Copyright Policy</a></li>
 <li><a href="https://sidbi.in/en/hyperlink-policy" data-translate="hyperlink">Hyperlink Policy</a></li>
@@ -5639,20 +6051,20 @@ $(function() {
 </div>
 </div>
 </footer>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/ui-core.min.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/plugins/bootstrapvalidator/bootstrapValidator.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/functions.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/swiper-bundle.min.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/fancybox.min.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/customScroll.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/front/js/general.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/ui-core.min.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/plugins/bootstrapvalidator/bootstrapValidator.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/functions.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/swiper-bundle.min.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/fancybox.min.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/customScroll.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/front/js/general.js"></script>
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/plugins/jsencrypt.min.js"></script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==" src="https://www.sidbi.in/assets/plugins/emailvalidate.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/plugins/jsencrypt.min.js"></script>
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==" src="https://www.sidbi.in/assets/plugins/emailvalidate.js"></script>
 
 
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 const scrollTop = document.querySelector('.scroll-top');
 if (scrollTop) {
     const togglescrollTop = function() {
@@ -5666,7 +6078,7 @@ if (scrollTop) {
     }));
 }
 </script>
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 $('#exampleModal').on('hidden.bs.modal', function(e) {
     $(this)
         .find("input,textarea,select")
@@ -5773,7 +6185,7 @@ function submitRegistrationForm() {
 
 
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener("click", function (event) {
     if (event.button !== 0) return; // Only trigger on left-click
 
@@ -5825,7 +6237,7 @@ document.addEventListener("click", function (event) {
 </script>
     <!-- to show footer icon by js -->
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 document.addEventListener("DOMContentLoaded", function () {
     const images = document.querySelectorAll("img");
     
@@ -5849,7 +6261,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <script src="https://info.sidbi.in/webchat/assets/sidbi-widget.js"
-  nonce="SzAr3vib78HIK9Hw6KlzmQ=="
+  nonce="jTGkAl8SsGMx3m/l7aqrdA=="
   data-icon-url="https://info.sidbi.in/webchat/assets/images/sidbi-assistant.png"
   data-chatbot-url="https://info.sidbi.in/webchat/"
   data-position="bottom-right"
@@ -5857,7 +6269,7 @@ document.addEventListener("DOMContentLoaded", function () {
   data-height="130vh">
 </script>
 
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 (function () {
  
     function syncChatbotLanguage() {
@@ -5932,7 +6344,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     Copyright © 2026 Small Industries Development Bank of India (SIDBI). All rights reserved                </p>
              
                     <p class="text-black mb-0 text-center">
-                        Last Updated: 27-11-2026                    </p>
+                        Last Updated: 04-12-2026                    </p>
                
             </div>
             <!-- <div class="col-md-3 text-end d-xl-block">
@@ -5942,7 +6354,7 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
 </div>
     
-<script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     document.addEventListener('DOMContentLoaded', function () {
         // Floating panel animation on load
         var x = document.getElementById("float");
@@ -6204,7 +6616,7 @@ document.getElementById('float-1')
 
 
     
-<style nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+<style nonce="jTGkAl8SsGMx3m/l7aqrdA==">
     /* Language Modal */
 .lang-modal[hidden] { display: none !important; }
 .lang-modal {
@@ -6301,7 +6713,7 @@ document.getElementById('float-1')
   <div class="lang-modal__backdrop"></div>
 </div>
 
-  <script nonce="SzAr3vib78HIK9Hw6KlzmQ==">
+  <script nonce="jTGkAl8SsGMx3m/l7aqrdA==">
 (function() {
   // === CONFIG ===
   const COOKIE_NAME = 'site_lang';
