@@ -4,7 +4,7 @@ Posts: 21 · published: 21 · promoted this run: 0 · blocking: 0
 
 | Regulator | Entity | Briefs | Published | Words | Gate |
 | --- | --- | --- | --- | --- | --- |
-| `rbi` | Reserve Bank of India | 6 | 6 | 5173 | ✅ pass |
+| `rbi` | Reserve Bank of India | 6 | 6 | 5188 | ✅ pass |
 | `sebi` | Securities and Exchange Board of India | 1 | 1 | 683 | ✅ pass |
 | `irdai` | Insurance Regulatory and Development Authority of India | 1 | 1 | 431 | ✅ pass |
 | `pfrda` | Pension Fund Regulatory and Development Authority | 1 | 1 | 473 | ✅ pass |

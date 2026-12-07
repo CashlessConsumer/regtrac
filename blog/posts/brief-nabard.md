@@ -1,6 +1,6 @@
 ---
 title: National Bank for Agriculture and Rural Development — what changed, and what to watch
-date: 2026-12-07
+date: 2026-09-13
 regulator: nabard
 regulator_name: National Bank for Agriculture and Rural Development
 event_type: register_note

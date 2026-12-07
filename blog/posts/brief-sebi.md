@@ -1,6 +1,6 @@
 ---
 title: Securities and Exchange Board of India — what changed, and what to watch
-date: 2026-12-07
+date: 2026-09-13
 regulator: sebi
 regulator_name: Securities and Exchange Board of India
 event_type: reform

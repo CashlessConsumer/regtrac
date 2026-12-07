@@ -1,6 +1,6 @@
 ---
 title: National Financial Reporting Authority — what changed, and what to watch
-date: 2026-12-07
+date: 2026-09-13
 regulator: nfra
 regulator_name: National Financial Reporting Authority
 event_type: register_note

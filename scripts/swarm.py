@@ -255,6 +255,11 @@ def main():
             # already promoted to `published` must not be demoted by a recompose.
             if old_meta.get("status") in ("published", "review"):
                 meta["status"] = old_meta["status"]
+            # A brief's date is the date it was composed, not the date CI last
+            # reran the swarm. Refreshing it would move the brief above the
+            # week's weekly edition on the blog index and archive.
+            if old_meta.get("date") and old_meta.get("date") != meta["date"]:
+                meta["date"] = old_meta["date"]
             if args.only_changed:
                 strip = lambda t: re.sub(r"^\*RegTrac Brief · .*$", "", t, flags=re.M)
                 if strip(old_body) == strip(body):

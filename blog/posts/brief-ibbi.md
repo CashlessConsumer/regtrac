@@ -1,6 +1,6 @@
 ---
 title: Insolvency and Bankruptcy Board of India — what changed, and what to watch
-date: 2026-12-07
+date: 2026-09-13
 regulator: ibbi
 regulator_name: Insolvency and Bankruptcy Board of India
 event_type: leadership

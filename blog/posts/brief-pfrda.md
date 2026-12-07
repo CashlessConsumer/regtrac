@@ -1,6 +1,6 @@
 ---
 title: Pension Fund Regulatory and Development Authority — what changed, and what to watch
-date: 2026-12-07
+date: 2026-09-13
 regulator: pfrda
 regulator_name: Pension Fund Regulatory and Development Authority
 event_type: leadership
