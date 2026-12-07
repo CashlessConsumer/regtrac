@@ -1,14 +1,14 @@
 # RegTrac editorial gate
 
-Posts: 20 · published: 20 · promoted this run: 0 · blocking: 0
+Posts: 21 · published: 21 · promoted this run: 0 · blocking: 0
 
 | Regulator | Entity | Briefs | Published | Words | Gate |
 | --- | --- | --- | --- | --- | --- |
-| `rbi` | Reserve Bank of India | 5 | 5 | 4297 | ✅ pass |
-| `sebi` | Securities and Exchange Board of India | 1 | 1 | 594 | ✅ pass |
+| `rbi` | Reserve Bank of India | 6 | 6 | 5173 | ✅ pass |
+| `sebi` | Securities and Exchange Board of India | 1 | 1 | 683 | ✅ pass |
 | `irdai` | Insurance Regulatory and Development Authority of India | 1 | 1 | 431 | ✅ pass |
 | `pfrda` | Pension Fund Regulatory and Development Authority | 1 | 1 | 473 | ✅ pass |
-| `ibbi` | Insolvency and Bankruptcy Board of India | 3 | 3 | 2297 | ✅ pass |
+| `ibbi` | Insolvency and Bankruptcy Board of India | 3 | 3 | 2460 | ✅ pass |
 | `ifsca` | International Financial Services Centres Authority | 1 | 1 | 447 | ✅ pass |
 | `nabard` | National Bank for Agriculture and Rural Development | 1 | 1 | 389 | ✅ pass |
 | `dicgc` | Deposit Insurance and Credit Guarantee Corporation | 1 | 1 | 406 | ✅ pass |

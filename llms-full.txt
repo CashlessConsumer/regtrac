@@ -1,6 +1,6 @@
 # RegTrac — full text
 
-Leadership as of 27 Nov 2026.
+Leadership as of 04 Dec 2026.
 
 ## Register
 
@@ -106,6 +106,8 @@ Site: https://www.npci.org.in
 
 ## Timeline
 
+- 2026-12-04 RBI: RBI Monetary Policy Committee's 64th meeting (2-4 Dec 2026) raises repo rate 50 bps to 6.00 per cent on a 5-1 vote; SDF 5.75 per cent, MSF and Bank Rate 6.25 per cent; stance retained at calibrated tightening; October CPI at 6.1 per cent above the 6 per cent tolerance band; minutes on 18 Dec 2026, next meeting 3-5 Feb 2027
+- 2026-12-04 RBI: RBI releases draft Framework for Issuance of Bonds by banks (PR 2026-2027/1654): general-purpose rupee bonds up to 25 per cent of Tier 1 capital, unsecured, uninsured, QIB-only, SLR-exempt with CRR three points lower; long-term bond minimum maturity cut from 7 to 5 years; comments by 25 Dec 2026; effective 1 Apr 2027
 - 2026-11-27 RBI: RBI issues six final KYC Amendment Directions (RBI/2026-27/311–316; PR 2026-2027/1584) setting a uniform SOP for temporary debit holds on suspected money-mule and cyber-fraud-linked amounts: hold, notify, 10 days for the customer to explain, 5 days for the bank to decide, police referral via NCRP-CFCFRMS, release on day 16 if no direction, 30-day maximum; effective 1 July 2027 or earlier at a bank’s option
 - 2026-11-25 SEBI: SEBI circular HO/38/14/(25)2026-MIRSD-POD3 centralises supplementary KYC data at KRAs, makes verified records portable and prescribes update/delink timelines; effective 24 December 2026, KRA SOP due within 30 days
 - 2026-11-25 IBBI: Rahul Madan took charge as IBBI Chairperson on 25 Nov 2026, ending the interim arrangement under which Whole-Time Member Jayanti Prasad had held additional charge since Ravi Mital retired on 13 Sep 2026; five-year term from assumption of charge or until further orders, notified by MCA in the Gazette of India; the register's 20 Nov deadline watch (Prasad's charge was to lapse with his own tenure) resolves with the appointment landing five days late
@@ -171,7 +173,7 @@ Out of scope by design: self-regulatory organisations — those live in SROTrac.
 
 ## Caveats
 
-- Leadership positions are stated **as of 27 Nov 2026** and will drift; rows carry their source so the next refresh can re-verify.
+- Leadership positions are stated **as of 04 Dec 2026** and will drift; rows carry their source so the next refresh can re-verify.
 - "Statutory adjacent" bodies (DICGC, NHB, SIDBI, NFRA) are institutions with statutory foundations but narrower or shifted regulatory roles (e.g., HFC regulation moved from NHB to RBI in 2019).
 - FSDC and NPCI are listed as context precisely because they lack statutes — the most consequential coordination in Indian finance happens in a body with no statutory foundation, and the payment rails are run by an industry-owned company. Both facts belong on the record, not in a footnote.
 

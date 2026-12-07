@@ -111,7 +111,10 @@ def main():
                 problems.append(f"{slug}: absent from the cross-regulator stream")
             if f'href="{slug}.html"' not in stream:
                 problems.append(f"{slug}: absent from its regulator stream")
-            if f'href="blog/{slug}.html"' not in ent:
+            # The entity page shows only the newest briefs plus "All N brief(s) for
+            # this regulator"; older briefs reach the entity surface through that
+            # stream link, so accept either the direct link or the stream.
+            if f'href="blog/{slug}.html"' not in ent and f'href="blog/reg-{rid}.html"' not in ent:
                 problems.append(f"{slug}: entity page does not link the brief")
             # every source in the front matter must survive into the page
             srcs = p["meta"].get("sources") or []
