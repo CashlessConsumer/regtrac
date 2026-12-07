@@ -1,6 +1,6 @@
 ---
 title: Deposit Insurance and Credit Guarantee Corporation — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: dicgc
 regulator_name: Deposit Insurance and Credit Guarantee Corporation
 event_type: register_note
@@ -22,11 +22,11 @@ sources:
 
 The backstop nobody thinks about until a bank fails: a Rs 5 lakh promise standing behind every deposit.
 
-*RegTrac Brief · 2026-11-30 · Statutory · adjacent · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Statutory · adjacent · register as of 04 December 2026*
 
 ## What changed
 
-- No sourced change is logged for DICGC since RegTrac's register was rebuilt on 27 November 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-dicgc.html)).
+- No sourced change is logged for DICGC since RegTrac's register was rebuilt on 04 December 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-dicgc.html)).
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - Cover has not moved from Rs 5 lakh since February 2020 while nominal deposits have grown — the real value of the guarantee has been eroding quietly.
 - There is no direct consumer channel to DICGC: claims are routed through the failed bank's liquidator and related disputes go to the RBI Ombudsman, which puts the payout timeline outside the depositor's control.
 - RegTrac's register logs no sourced change at DICGC since it was built — for a backstop this quiet, that is itself the finding.
-- *Every watchpoint above is tracked against the [RegTrac register entry for DICGC](https://regtrac.cashlessconsumer.in/reg-dicgc.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for DICGC](https://regtrac.cashlessconsumer.in/reg-dicgc.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

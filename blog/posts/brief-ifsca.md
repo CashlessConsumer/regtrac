@@ -1,6 +1,6 @@
 ---
 title: International Financial Services Centres Authority — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: ifsca
 regulator_name: International Financial Services Centres Authority
 event_type: leadership
@@ -23,13 +23,13 @@ sources:
 
 India's youngest and most unusual regulator: one authority, all sectors, one square kilometre. Since 1 October 2020, IFSCA has replaced RBI, SEBI, IRDAI and PFRDA inside GIFT City — banking, markets, insurance, pensions, fintech — with a mandate to compete with Singapore and Dubai. Speed is the product; the governance question is whether speed is being regulated.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Statutory regulator · register as of 04 December 2026*
 
 ## What changed
 
 - **2026-08-01** — K. Rajaraman's IFSCA chair tenure extended till Oct 2028 (Aug 2026) ([Leadership source](https://m.economictimes.com/news/india/govt-extends-ifsc-authority-chairman-k-rajaramans-tenure-till-oct-2028/articleshow/132770365.cms)).
 - **Chairperson:** K. Rajaraman (since 2023-09 — Tenure extended to Oct 2028 (Aug 2026), succeeding Injeti Srinivas) ([appointment source](https://m.economictimes.com/news/india/govt-extends-ifsc-authority-chairman-k-rajaramans-tenure-till-oct-2028/articleshow/132770365.cms)).
-- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
+- *Register position as rebuilt on 04 December 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -52,7 +52,7 @@ IFSCA's SRO framework applications and the entities that comment on them are the
 - One regulator writing banking + markets + insurance rules at speed, with sandbox forbearance and limited parliamentary scrutiny of IFSC rulebooks — the thinnest accountability-to-power ratio in Indian financial regulation.
 - Boundary bargaining with mainland regulators (bond platforms, reinsurance) happens in consultation papers that read technical but reallocate entire product categories.
 - Leadership extension (2026) with no published selection benchmark — consistent with the ACC-appointment pattern across all regulators.
-- *Every watchpoint above is tracked against the [RegTrac register entry for IFSCA](https://regtrac.cashlessconsumer.in/reg-ifsca.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for IFSCA](https://regtrac.cashlessconsumer.in/reg-ifsca.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

@@ -1,6 +1,6 @@
 ---
 title: Small Industries Development Bank of India — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: sidbi
 regulator_name: Small Industries Development Bank of India
 event_type: register_note
@@ -22,11 +22,11 @@ sources:
 
 MSME development finance, deliberately not a conduct regulator.
 
-*RegTrac Brief · 2026-11-30 · Statutory · adjacent · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Statutory · adjacent · register as of 04 December 2026*
 
 ## What changed
 
-- No sourced change is logged for SIDBI since RegTrac's register was rebuilt on 27 November 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-sidbi.html)).
+- No sourced change is logged for SIDBI since RegTrac's register was rebuilt on 04 December 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-sidbi.html)).
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - Borrower disputes go back to the lender or the RBI's ombudsman routes — SIDBI's own desk only covers direct borrowers.
 - Development-finance institutions publish far less than regulators do, so the accountability gap here is transparency, not enforcement.
 - RegTrac's register logs no sourced change at SIDBI since it was built.
-- *Every watchpoint above is tracked against the [RegTrac register entry for SIDBI](https://regtrac.cashlessconsumer.in/reg-sidbi.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for SIDBI](https://regtrac.cashlessconsumer.in/reg-sidbi.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

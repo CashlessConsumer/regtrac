@@ -1,6 +1,6 @@
 ---
 title: Pension Fund Regulatory and Development Authority — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: pfrda
 regulator_name: Pension Fund Regulatory and Development Authority
 event_type: leadership
@@ -23,13 +23,13 @@ sources:
 
 The youngest of the big-four regulators. PFRDA runs the National Pension System and Atal Pension Yojana — the retirement money of government employees, since 2004, and any citizen who opts in. Its core consumer problem: subscribers take all the market risk, while fund managers take management fees on other people's retirement.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Statutory regulator · register as of 04 December 2026*
 
 ## What changed
 
 - **2025-06-20** — Sivasubramanian Ramann assumes charge as PFRDA Chairperson (20 Jun 2025) ([Leadership source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
 - **Chairperson:** Sivasubramanian Ramann (since 2025-06-20 — Former Deputy CAG and CTO Office of CAG) ([appointment source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
-- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
+- *Register position as rebuilt on 04 December 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -53,7 +53,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - Pension funds are subsidiaries of the same fund houses and insurers whose products they "compete" on — fee and default-scheme design are the places to watch.
 - Product design by expert panel (assured payout, inflation-linked NPS) is good process, but panel composition and submissions are not published.
 - Coverage push toward informal workers via UPI-based micro-contributions will make PFRDA a mass-market DPI regulator — consumer protection staffing has not visibly scaled to match.
-- *Every watchpoint above is tracked against the [RegTrac register entry for PFRDA](https://regtrac.cashlessconsumer.in/reg-pfrda.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for PFRDA](https://regtrac.cashlessconsumer.in/reg-pfrda.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

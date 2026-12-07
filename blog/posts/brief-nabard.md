@@ -1,6 +1,6 @@
 ---
 title: National Bank for Agriculture and Rural Development — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: nabard
 regulator_name: National Bank for Agriculture and Rural Development
 event_type: register_note
@@ -23,12 +23,12 @@ sources:
 
 Part development bank, part supervisor. NABARD refinances rural credit and runs India's farm-infrastructure funds — and, less visibly, carries statutory supervisory duties over cooperative banks and regional rural banks, the weakest links in India's deposit-safety chain.
 
-*RegTrac Brief · 2026-11-30 · Statutory regulator · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Statutory regulator · register as of 04 December 2026*
 
 ## What changed
 
 - **Chairman:** Shaji K V (since 2022-12 — Confirmed in office as of Sep 2026) ([appointment source](https://guidely.in/current-affairs/daily-current-affairs-05-september-2026)).
-- *Register position as rebuilt on 27 November 2026; every line above carries its own source.*
+- *Register position as rebuilt on 04 December 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -50,7 +50,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 
 - Cooperative banking supervision is the longest-running accountability muddle in Indian finance — NABARD inspects, RBI licenses, state registrars co-exist; failures (the urban co-op pattern) fall between chairs.
 - Appointment and tenure norms for the chairman track the PSU-bank pattern (Centre-decided) rather than an independent process.
-- *Every watchpoint above is tracked against the [RegTrac register entry for NABARD](https://regtrac.cashlessconsumer.in/reg-nabard.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for NABARD](https://regtrac.cashlessconsumer.in/reg-nabard.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

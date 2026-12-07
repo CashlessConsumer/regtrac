@@ -1,6 +1,6 @@
 ---
 title: National Payments Corporation of India — what changed, and what to watch
-date: 2026-11-30
+date: 2026-12-07
 regulator: npci
 regulator_name: National Payments Corporation of India
 event_type: register_note
@@ -22,11 +22,11 @@ sources:
 
 Everyone assumes it is a regulator. It is not: NPCI is a Section 8 company that runs UPI.
 
-*RegTrac Brief · 2026-11-30 · Non-statutory · context · register as of 27 November 2026*
+*RegTrac Brief · 2026-12-07 · Non-statutory · context · register as of 04 December 2026*
 
 ## What changed
 
-- No sourced change is logged for NPCI since RegTrac's register was rebuilt on 27 November 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-npci.html)).
+- No sourced change is logged for NPCI since RegTrac's register was rebuilt on 04 December 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-npci.html)).
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ NPCI sits between the regulator and the industry: the firms that shape its rules
 - Rail-level decisions — transaction limits, uptime, dispute turnaround — are made by a private company whose governance the public cannot inspect the way it inspects a statutory regulator.
 - The escalation ladder for a failed UPI transaction ends at the RBI Ombudsman, which means the operator of the rail is not the body that answers for it.
 - RegTrac's register logs no sourced change at NPCI since it was built, despite UPI volumes being the most consequential numbers in Indian retail finance.
-- *Every watchpoint above is tracked against the [RegTrac register entry for NPCI](https://regtrac.cashlessconsumer.in/reg-npci.html), as rebuilt on 27 November 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for NPCI](https://regtrac.cashlessconsumer.in/reg-npci.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 
