@@ -8,9 +8,13 @@ cd "$(dirname "$0")/.."
 UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
 RAW=data/raw
 fetch() { # fetch <url> <outfile> — keeps the old snapshot if the new one is a WAF block page
+  # Minimum plausible homepage size: RBI's WAF serves a ~620-byte "Unauthorised
+  # Access / Support ID" stub with a 200 that no keyword below catches (2026-12-08),
+  # and the drift check then reports all RBI handles as missing.
   local tmp; tmp=$(mktemp)
   curl -sL --max-time 40 -A "$UA" "$1" -o "$tmp"
-  if [ -s "$tmp" ] && ! grep -qiE 'cloudflare|access denied|attention required|edgesuite|just a moment' "$tmp"; then
+  if [ "$(wc -c < "$tmp")" -ge 5000 ] && \
+     ! grep -qiE 'cloudflare|access denied|unauthori[sz]ed access|support id|attention required|edgesuite|just a moment' "$tmp"; then
     mv "$tmp" "$2"
   else
     rm -f "$tmp"; return 1
