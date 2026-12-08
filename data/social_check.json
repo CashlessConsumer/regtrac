@@ -1,7 +1,13 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-08",
   "official_site_accounts": 32,
-  "still_linked": 32,
-  "missing_from_site": [],
+  "still_linked": 27,
+  "missing_from_site": [
+    "rbi:x",
+    "rbi:instagram",
+    "rbi:facebook",
+    "rbi:linkedin",
+    "rbi:youtube"
+  ],
   "skipped_platform_lookup": 8
 }
