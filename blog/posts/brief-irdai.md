@@ -23,14 +23,14 @@ sources:
 
 The policyholder's regulator — in theory. IRDAI licenses insurers and intermediaries, approves products, and sits on top of grievance machinery (Bima Bharosa, insurance ombudsmen) that handles hundreds of thousands of complaints a year, dominated by mis-selling and claim rejections.
 
-*RegTrac Brief · 2026-12-07 · Statutory regulator · register as of 04 December 2026*
+*RegTrac Brief · 2026-12-14 · Statutory regulator · register as of 11 December 2026*
 
 ## What changed
 
 - **2025-07-24** — Ajay Seth appointed IRDAI Chairperson (24 Jul 2025), succeeding Debasish Panda ([Leadership source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
 - **Chairperson:** Ajay Seth (since 2025-07-24 — Former DEA Secretary, succeeding Debasish Panda) ([appointment source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
 - **Whole-Time Member (Life):** Swaminathan S Iyer (since 2025) ([appointment source](https://bfsi.economictimes.indiatimes.com/articles/leadership-overhaul-in-indian-regulatory-bodies-2025-changes-at-rbi-sebi-irdai-and-pfrda/126188548)).
-- *Register position as rebuilt on 04 December 2026; every line above carries its own source.*
+- *Register position as rebuilt on 11 December 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -53,7 +53,7 @@ Insurance industry bodies that SEBI and IRDAI interface with are tracked alongsi
 - The 2023-25 reform wave ("Insurance for All by 2047", use-and-file, FDI liberalisation announced in the 2025 Budget and legislated that year) loosens pre-market checks; consumer protection has to be won in enforcement instead.
 - Industry bodies (GI Council, Life Council, IBAI) co-write charters and standard terms — whose draft wins is not published.
 - Insurer-side data: grievance volumes by insurer are published; enforcement actions against insurers for repeat grievance patterns are not — the asymmetry that lets bad claims behaviour persist.
-- *Every watchpoint above is tracked against the [RegTrac register entry for IRDAI](https://regtrac.cashlessconsumer.in/reg-irdai.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for IRDAI](https://regtrac.cashlessconsumer.in/reg-irdai.html), as rebuilt on 11 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

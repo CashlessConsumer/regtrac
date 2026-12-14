@@ -22,11 +22,11 @@ sources:
 
 Built to grow housing finance, then stripped of the rulebook it was built around.
 
-*RegTrac Brief · 2026-12-07 · Statutory · adjacent · register as of 04 December 2026*
+*RegTrac Brief · 2026-12-14 · Statutory · adjacent · register as of 11 December 2026*
 
 ## What changed
 
-- No sourced change is logged for NHB since RegTrac's register was rebuilt on 04 December 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-nhb.html)).
+- No sourced change is logged for NHB since RegTrac's register was rebuilt on 11 December 2026. The brief records the standing position, and the next revision will report the first sourced movement ([register entry](https://regtrac.cashlessconsumer.in/reg-nhb.html)).
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - The split model — refinance at NHB, supervision at RBI — leaves no single body accountable for housing-finance market conduct.
 - No consumer grievance route terminates at NHB itself; HFC complaints now sit under the RBI Ombudsman.
 - RegTrac's register logs no sourced change at NHB since it was built, though the 2019 transfer remains the defining fact on its page.
-- *Every watchpoint above is tracked against the [RegTrac register entry for NHB](https://regtrac.cashlessconsumer.in/reg-nhb.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for NHB](https://regtrac.cashlessconsumer.in/reg-nhb.html), as rebuilt on 11 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 

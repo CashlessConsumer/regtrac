@@ -3,7 +3,7 @@ title: Insolvency and Bankruptcy Board of India — what changed, and what to wa
 date: 2026-09-13
 regulator: ibbi
 regulator_name: Insolvency and Bankruptcy Board of India
-event_type: leadership
+event_type: reform
 status: published
 summary: IBBI: The regulator for the end of the corporate life cycle: insolvency professionals, their agencies, information utilities, and the process rules under the Insolvency and Bankruptcy Code, 2016. For…
 personas:
@@ -14,10 +14,10 @@ personas:
   - mapper
   - skeptic
 sources:
+  - https://ibbi.gov.in/uploads/whatsnew/770332352332424054a8075740dd9f35.pdf
   - https://m.economictimes.com/news/india/rahul-madan-takes-charge-as-ibbi-chairperson-for-five-year-term/articleshow/136238832.cms
   - https://www.gktoday.in/jayanti-prasad-gets-additional-charge-as-ibbi-chairperson
   - https://m.economictimes.com/news/india/jayanti-prasad-gets-additional-charge-as-insolvency-and-bankruptcy-board-chairperson/articleshow/134396665.cms
-  - https://www.livelawbiz.com/high-court/calcutta-high-court/calcutta-high-court-ibbi-chairperson-cannot-act-as-disciplinary-committee-under-insolvency-and-bankruptcy-code-sashi-agarwal-541570
   - https://www.thehindubusinessline.com/money-and-banking/rahul-madan-takes-charge-as-ibbi-chairperson/article71747475.ece
   - https://regtrac.cashlessconsumer.in/reg-ibbi.html
   - https://www.ibbi.gov.in
@@ -27,18 +27,18 @@ sources:
 
 The regulator for the end of the corporate life cycle: insolvency professionals, their agencies, information utilities, and the process rules under the Insolvency and Bankruptcy Code, 2016. For consumers it matters disproportionately — homebuyers became financial creditors under the IBC, so IBBI process rules decide whether flat-buyers in a stuck project recover money or watch it dissipate.
 
-*RegTrac Brief · 2026-12-07 · Statutory regulator · register as of 04 December 2026*
+*RegTrac Brief · 2026-12-14 · Statutory regulator · register as of 11 December 2026*
 
 ## What changed
 
+- **2026-12-04** — IBBI issues Panel of Insolvency Professionals Guidelines, 2026 (4 Dec 2026), effective immediately and superseding earlier guidelines: two panels a year (1 Jan-30 Jun, 1 Jul-31 Dec), eligibility conditional on an AFA valid for the full panel and the regulation 7B assignment cap, IPs ranked by fewest ongoing assignments, provisional list before the final panel ([Reform source](https://ibbi.gov.in/uploads/whatsnew/770332352332424054a8075740dd9f35.pdf)).
 - **2026-11-25** — Rahul Madan took charge as IBBI Chairperson on 25 Nov 2026, ending the interim arrangement under which Whole-Time Member Jayanti Prasad had held additional charge since Ravi Mital retired on 13 Sep 2026; five-year term from assumption of charge or until further orders, notified by MCA in the Gazette of India; the register's 20 Nov deadline watch (Prasad's charge was to lapse with his own tenure) resolves with the appointment landing five days late ([Leadership source](https://m.economictimes.com/news/india/rahul-madan-takes-charge-as-ibbi-chairperson-for-five-year-term/articleshow/136238832.cms)).
 - **2026-11-20** — Stated end date of Jayanti Prasad's additional charge as IBBI Chairperson (held since 13 Sep 2026) arrives on 20 Nov 2026; no successor appointment or extension announced on the Board's website as of 22 Nov 2026 ([Leadership source](https://www.gktoday.in/jayanti-prasad-gets-additional-charge-as-ibbi-chairperson)).
 - **2026-09-13** — Jayanti Prasad, Whole-Time Member, takes additional charge as IBBI Chairperson after Ravi Mital's tenure ends (turned 65); charge runs until 20 Nov 2026 or till a successor joins ([Leadership source](https://m.economictimes.com/news/india/jayanti-prasad-gets-additional-charge-as-insolvency-and-bankruptcy-board-chairperson/articleshow/134396665.cms)).
-- **2026-07-16** — Calcutta High Court holds IBBI Chairperson cannot act as the Disciplinary Committee under IBC ([Reform source](https://www.livelawbiz.com/high-court/calcutta-high-court/calcutta-high-court-ibbi-chairperson-cannot-act-as-disciplinary-committee-under-insolvency-and-bankruptcy-code-sashi-agarwal-541570)).
 - **Chairperson:** Ravi Mital (since 2021-10 — Tenure ended 13 Sep 2026 on turning 65 (five-year term or age 65, whichever earlier); successor search had opened Jun 2026; attendance list of the 30th FSDC meeting (23 Oct 2026) records his successor in acting charge, succeeding M S Sahoo) ([appointment source](https://m.economictimes.com/news/india/jayanti-prasad-gets-additional-charge-as-insolvency-and-bankruptcy-board-chairperson/articleshow/134396665.cms)).
 - **Chairperson (additional charge):** Jayanti Prasad (since 2026-09 — Whole-Time Member; additional charge 13 Sep-25 Nov 2026, ended when Rahul Madan took charge as Chairperson; 1986-batch IA&AS; charge had been set to lapse on his own IBBI tenure completing 20 Nov 2026 absent a successor, succeeding Ravi Mital) ([appointment source](https://www.thehindubusinessline.com/money-and-banking/rahul-madan-takes-charge-as-ibbi-chairperson/article71747475.ece)).
 - **Chairperson:** Rahul Madan (since 2026-11 — Five-year term from 25 Nov 2026 (date of assuming charge) or until further orders, whichever earlier; MCA appointment notified in the Gazette of India; ex-Managing Director of IIIPI (Indian Institute of Insolvency Professionals of ICAI) for 6+ years; CA, cost and management accountant, qualified insolvency professional; 24+ years in banking (SBI, Kotak Mahindra, ICICI); MCA Secretary named him chairperson-designate at IIIPI's 10th Foundation Day (Nov 2026), succeeding Ravi Mital (Jayanti Prasad held additional charge in the interim, 13 Sep-25 Nov 2026)) ([appointment source](https://m.economictimes.com/news/india/rahul-madan-takes-charge-as-ibbi-chairperson-for-five-year-term/articleshow/136238832.cms)).
-- *Register position as rebuilt on 04 December 2026; every line above carries its own source.*
+- *Register position as rebuilt on 11 December 2026; every line above carries its own source.*
 
 ## Why it matters
 
@@ -62,14 +62,14 @@ Who lobbies these decisions, and what consultation comments were filed, is the m
 - The **IBC Amendment Act, 2026** bars resolution professionals from acting as liquidators in the same matter — a revolving-door fix forced by persistent practice.
 - The **Corporate Laws (Amendment) Bill, 2026 (Clause 73)** would make IBBI the country's statutory valuation authority — a major power expansion grafted onto an insolvency regulator; valuation is where insolvency money is made and lost.
 - Committee-of-creditors discretion (CoC is dominated by financial creditors) is where consumer claims get haircuts; IBBI writes those rules.
-- *Every watchpoint above is tracked against the [RegTrac register entry for IBBI](https://regtrac.cashlessconsumer.in/reg-ibbi.html), as rebuilt on 04 December 2026; no line here rests on information the register does not carry.*
+- *Every watchpoint above is tracked against the [RegTrac register entry for IBBI](https://regtrac.cashlessconsumer.in/reg-ibbi.html), as rebuilt on 11 December 2026; no line here rests on information the register does not carry.*
 
 ## Evidence
 
+- [Reform · 2026-12-04](https://ibbi.gov.in/uploads/whatsnew/770332352332424054a8075740dd9f35.pdf)
 - [Leadership · 2026-11-25](https://m.economictimes.com/news/india/rahul-madan-takes-charge-as-ibbi-chairperson-for-five-year-term/articleshow/136238832.cms)
 - [Leadership · 2026-11-20](https://www.gktoday.in/jayanti-prasad-gets-additional-charge-as-ibbi-chairperson)
 - [Leadership · 2026-09-13](https://m.economictimes.com/news/india/jayanti-prasad-gets-additional-charge-as-insolvency-and-bankruptcy-board-chairperson/articleshow/134396665.cms)
-- [Reform · 2026-07-16](https://www.livelawbiz.com/high-court/calcutta-high-court/calcutta-high-court-ibbi-chairperson-cannot-act-as-disciplinary-committee-under-insolvency-and-bankruptcy-code-sashi-agarwal-541570)
 - [Appointment · Chairperson (additional charge)](https://www.thehindubusinessline.com/money-and-banking/rahul-madan-takes-charge-as-ibbi-chairperson/article71747475.ece)
 - [RegTrac register entry](https://regtrac.cashlessconsumer.in/reg-ibbi.html)
 - [IBBI — official site](https://www.ibbi.gov.in)
