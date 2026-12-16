@@ -2,7 +2,7 @@
 
 **The watchers, watched.** A public register of India's statutory financial regulators — their statutes, powers, leadership appointments, grievance machinery and accountability gaps.
 
-**Live:** https://regtrac.cashlessconsumer.in (GitHub Pages; falls back to https://cashlessconsumer.github.io/regtrac/ until the DNS CNAME `regtrac → cashlessconsumer.github.io` is added on Netlify DNS)
+**Live:** https://regtrac.cashlessconsumer.in (GitHub Pages; fallback: https://cashlessconsumer.github.io/regtrac/)
 
 Part of a three-layer **sousveillance stack** for financial-sector policy making in India:
 
@@ -10,17 +10,17 @@ Part of a three-layer **sousveillance stack** for financial-sector policy making
 | --- | --- | --- | --- |
 | Rule-writers | **RegTrac** (this) | live | statutory regulators |
 | Rule-borrowers | [SROTrac](https://srotrac.cashlessconsumer.in) | live | RBI-recognised SROs + rosters |
-| Rule-buyers | LobbyWatch | planned | consultations, access, revolving doors |
+| Rule-buyers | [LobbyWatch](https://lobbywatch.cashlessconsumer.in) | live | consultations, access, revolving doors |
 
 Concept and build order for the third layer: `SOUSVEILLANCE.md`.
 
-## Register (as of 2026-09-12)
+## Register (as of 2026-12-16)
 
 - **Statutory core (7):** RBI, SEBI, IRDAI, PFRDA, IBBI, IFSCA, NABARD
 - **Statutory adjacent (4):** DICGC, NHB, SIDBI, NFRA
 - **Non-statutory context (2, flagged):** FSDC, NPCI
 
-13 entities · 14 sourced appointments · 38 timeline events.
+13 entities · 19 sourced appointments · 54 timeline events · 40 official social accounts.
 
 ## Layout
 
