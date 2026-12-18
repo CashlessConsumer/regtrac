@@ -172,7 +172,7 @@ Out of scope by design: self-regulatory organisations — those live in SROTrac.
 - The register is a small, auditable CSV — one row per entity — with the statute, establishing date, parent ministry, mandate and consumer grievance route.
 - Leadership rows are added only with an appointment date and a source URL. Claims without a source stay out.
 - The timeline is one row per event, same rule.
-- Everything is regenerated from data by a single build script; the site is static HTML with no trackers, no cookies, no JavaScript dependencies.
+- Everything is regenerated from data by a single build script; the site is static HTML with no cookies and no third-party trackers. Core pages have no JavaScript dependencies; the only script is the cookieless GoatCounter analytics snippet (self-hosted by CashlessConsumer): Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.
 
 ## Caveats
 

@@ -55,7 +55,7 @@ EVENT_TYPE_LABELS = {
     "sro_framework": "SRO framework", "register_note": "Register note",
 }
 
-FORTY = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex">\n<title>Page not found — RegTrac</title>\n<style>body{{margin:0;background:#ededf0;color:#1c1d22;font-family:Georgia,\'Times New Roman\',serif;display:flex;min-height:100vh;align-items:center;justify-content:center}}main{{max-width:34rem;padding:2rem;text-align:center}}.kicker{{font-family:\'IBM Plex Mono\',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#1d4ed8}}h1{{font-size:2rem;margin:.4rem 0 .8rem}}p{{line-height:1.6;color:#44454f}}a{{color:#1d4ed8}}</style>\n</head>\n<body><main>\n<div class="kicker">REG TRAC · a cashlessconsumer register</div>\n<h1>Page not found</h1>\n<p>The ledger has no page at this address. Start from the <a href="/">register</a> or search the full sousveillance stack at <a href="/search.html">/search</a>.</p>\n</main></body>\n</html>\n'
+FORTY = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex">\n<title>Page not found — RegTrac</title>\n<style>body{{margin:0;background:#ededf0;color:#1c1d22;font-family:Georgia,\'Times New Roman\',serif;display:flex;min-height:100vh;align-items:center;justify-content:center}}main{{max-width:34rem;padding:2rem;text-align:center}}.kicker{{font-family:\'IBM Plex Mono\',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#1d4ed8}}h1{{font-size:2rem;margin:.4rem 0 .8rem}}p{{line-height:1.6;color:#44454f}}a{{color:#1d4ed8}}</style>\n</head>\n<body><main>\n<div class="kicker">REG TRAC · a cashlessconsumer register</div>\n<h1>Page not found</h1>\n<p>The ledger has no page at this address. Start from the <a href="/">register</a> or search the full sousveillance stack at <a href="/search.html">/search</a>.</p>\n<p style=\"font-size:.78rem;color:#777;\">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>\n</main><script data-goatcounter=\"https://ocitwo.hen-economy.ts.net/regtrac/count\" async src=\"https://ocitwo.hen-economy.ts.net/regtrac/count.js\"></script></body>\n</html>\n'
 
 
 def read_csv(name):
@@ -175,6 +175,7 @@ def footer():
     <p><a href="https://regtrac.cashlessconsumer.in/about.html">Methodology</a> · <a href="https://regtrac.cashlessconsumer.in/llms.txt">llms.txt</a> · <a href="https://github.com/CashlessConsumer/regtrac" rel="noopener">Data &amp; code: GitHub</a></p>
     <p><strong>Data: CC BY 4.0</strong> — attribution “RegTrac / CashlessConsumer”. Code: MIT.</p>
     <p>Watch the watchers — every appointment, power and grievance route is cited to a public record; corrections welcome via GitHub.</p>
+    <p class="colophon">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
   </div>
 </footer>'''
 
@@ -256,6 +257,7 @@ def page(title, desc, body, active, extra_head="", depth=0):
 </main>
 {stack_band(depth)}
 {footer()}
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/regtrac/count" async src="https://ocitwo.hen-economy.ts.net/regtrac/count.js"></script>
 </body>
 </html>'''
 
@@ -646,7 +648,7 @@ Out of scope by design: self-regulatory organisations — those live in SROTrac.
 - The register is a small, auditable CSV — one row per entity — with the statute, establishing date, parent ministry, mandate and consumer grievance route.
 - Leadership rows are added only with an appointment date and a source URL. Claims without a source stay out.
 - The timeline is one row per event, same rule.
-- Everything is regenerated from data by a single build script; the site is static HTML with no trackers, no cookies, no JavaScript dependencies.
+- Everything is regenerated from data by a single build script; the site is static HTML with no cookies and no third-party trackers. Core pages have no JavaScript dependencies; the only script is the cookieless GoatCounter analytics snippet (self-hosted by CashlessConsumer): Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.
 
 ## Caveats
 
