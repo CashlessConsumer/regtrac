@@ -13,8 +13,11 @@ fetch() { # fetch <url> <outfile> — keeps the old snapshot if the new one is a
   # and the drift check then reports all RBI handles as missing.
   local tmp; tmp=$(mktemp)
   curl -sL --max-time 40 -A "$UA" "$1" -o "$tmp"
+  # Block-page signatures only. Matching bare 'cloudflare' false-positived on
+  # every page that loads cdnjs.cloudflare.com assets, which silently froze the
+  # PFRDA, IFSCA and DICGC snapshots from 2026-12-02 (found 2026-12-18).
   if [ "$(wc -c < "$tmp")" -ge 5000 ] && \
-     ! grep -qiE 'cloudflare|access denied|unauthori[sz]ed access|support id|attention required|edgesuite|just a moment' "$tmp"; then
+     ! grep -qiE 'attention required!? *\| *cloudflare|just a moment|you have been blocked|cf-error-details|cloudflare ray id|access denied|unauthori[sz]ed access|support id|edgesuite' "$tmp"; then
     mv "$tmp" "$2"
   else
     rm -f "$tmp"; return 1

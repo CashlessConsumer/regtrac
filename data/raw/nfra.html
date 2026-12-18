@@ -42,7 +42,7 @@
 <link rel='stylesheet' id='sliderhelper-css-css' href='https://nfra.gov.in/wp-content/themes/dbim-theme/css/addons/sliderhelper.css' media='all' />
 <link rel='stylesheet' id='sortable-table-css-css' href='https://nfra.gov.in/wp-content/themes/dbim-theme/css/sortable-table.css' media='all' />
 <link rel='stylesheet' id='main-css-css' href='https://nfra.gov.in/wp-content/themes/dbim-theme/style.css' media='all' />
-<link rel='stylesheet' id='js_composer_front-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/js_composer.min.css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/js_composer_optimized.min.css' media='all' />
 <style id="js_composer_front-inline-css">
 @media (min-width: 1200px){.vc_hidden-xl{display:none!important}}@media (min-width: 1024px) and (max-width: 1199px){.vc_hidden-lg{display:none!important}}@media (min-width: 768px) and (max-width: 1023px){.vc_hidden-md{display:none!important}}@media (min-width: 640px) and (max-width: 767px){.vc_hidden-sm{display:none!important}}@media (max-width: 639px){.vc_hidden-xs{display:none!important}}
 /*# sourceURL=js_composer_front-inline-css */
@@ -114,128 +114,7 @@ var S3WaaSAccessibilityParams = {"blogInfoName":"National Financial Reporting Au
 
         </style>
     </noscript>
-    <style>
-.modalbox-container {
-    position: fixed;
-    left: 0;
-    right: 0;
-    top: 0;
-    bottom: 0;
-    text-align: center;
-    background-color: rgba(0, 0, 0, .75);
-    overflow-y: auto;
-    display: inline-grid;
-    align-items: center;
-    z-index: 999999
-}
-
-.modalbox-container .modal-box {
-    display: inline-block;
-    max-width: 1000px;
-    position: relative;
-    margin: 0 auto;
-    background:#fff;
-}
-
-.modalbox-container .modal-box img {
-    max-width: 100%;
-    border: 2px solid #fff;
-    border-radius: 5px 0 5px 5px;
-    box-shadow: 0 0 30px 0 #000
-}
-
-.modalbox-container .close-popup {
-    position: absolute;
-    top: 0;
-    right: -40px;
-    width: 40px;
-    height: 40px;
-    line-height: 40px;
-    background: #fff;
-    text-decoration: none;
-    font-size: 24px;
-    color: #000;
-    border-radius: 0 5px 5px 0
-}
-
-.contrast .modalbox-container .close-popup {
-    background: #ff0
-}
-
-@media (max-width:800px) {
-    .modalbox-container .modal-box {
-        margin: 45px
-    }
-
-    .modalbox-container .modal-box img {
-        width: 100%
-    }
-}
-
-.yt-popup {
-    width: 750px;
-    height: 600px;
-}
-
-@media (max-width: 800px) {
-    .yt-popup {
-        width: 100%;
-        height: auto;
-        min-height: 300px;
-    }
-}
-</style>
-<script>
-jQuery(document).ready(function($) {
-
-    let $modal_popup = 'b321e268e1a1dca33bde8711d608afde';
-    let $only_once = '';
-
-    let $s3waas_modal_cookie = getCookie('s3waas_modal_cookie');
-
-
-    if ($modal_popup != $s3waas_modal_cookie) {
-        deleteCookie('s3waas_modal_cookie');
-        $s3waas_modal_cookie = null;
-    }
-    if (!$only_once) {
-        $('.modalbox-container').removeClass('hide');
-        $('html,body').css('overflow', 'hidden');
-        $('.modalbox-banner').focus();
-    } else {
-        if ($s3waas_modal_cookie == null) {
-            $('.modalbox-container').removeClass('hide');
-            $('html,body').css('overflow', 'hidden');
-            $('.modalbox-banner').focus();
-        }
-    }
-
-    $("#s3wassModalpopupClose").click(function() {
-        if ($only_once) {
-            let nonce = $(this).attr('data-nonce');
-            $.post(ajaxurl, {
-                nonce: nonce,
-                action: 's3waas_modal_cookie'
-            }, function() {
-                return true
-            });
-        }
-        $(".modalbox-container").hide();
-        $('.skip-to-content').focus();
-        $('html,body').css('overflow', '');
-        var video = $(".yt-popup").attr("src");
-        $(".yt-popup").attr("src", "").attr("src", video);
-    });
-    $(document).keyup(function(e) {
-        if (e.key === "Escape") { // escape key maps to keycode `27`
-            if ($(".modalbox-container").length > 0) {
-                $("#s3wassModalpopupClose").trigger('click');
-            }
-        }
-    });
-})
-</script>
-<meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+    <meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
 <style type="text/css" data-type="vc_shortcodes-custom-css">.vc_custom_1791436167693{margin-top: 35px !important;background-color: #F1F1F1 !important;}.vc_custom_1580385589682{padding-top: 35px !important;}.vc_custom_1675148758428{margin-top: 25px !important;padding-bottom: 45px !important;}.vc_custom_1580385474400{padding-top: 35px !important;}.vc_custom_1553661887277{margin-top: 30px !important;margin-bottom: -4px !important;}.vc_custom_1728032542146{padding-top: 0px !important;padding-bottom: 0px !important;}.vc_custom_1675148823501{border-top-width: 1px !important;border-right-width: 1px !important;border-bottom-width: 1px !important;border-left-width: 1px !important;padding-top: 35px !important;border-left-color: #052963 !important;border-left-style: solid !important;border-right-color: #052963 !important;border-right-style: solid !important;border-top-color: #052963 !important;border-top-style: solid !important;border-bottom-color: #052963 !important;border-bottom-style: solid !important;}.vc_custom_1675148852097{padding-top: 25px !important;}.vc_custom_1554875190075{margin-left: -5px !important;}.vc_custom_1580385459984{padding-top: 35px !important;}.vc_custom_1553661928685{margin-top: 10px !important;}</style><noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>    <!--[if lt IE 9]>
         <script src="https://nfra.gov.in/wp-content/themes/dbim-theme/js/html5shiv.min.js"></script>
     <![endif]-->
@@ -245,7 +124,9 @@ jQuery(document).ready(function($) {
 <link rel='stylesheet' id='custom-flexslider-css' href='https://nfra.gov.in/wp-content/mu-plugins/shortcodes/assets/css/custom-flexslider.css' media='all' />
 <link rel='stylesheet' id='vc_animate-css-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/lib/vendor/dist/animate.css/animate.min.css' media='all' />
 <link rel='stylesheet' id='news-ticker-style-css' href='https://nfra.gov.in/wp-content/mu-plugins/shortcodes/assets/css/news-ticker.css' media='all' />
-<link rel='stylesheet' id='vc_tta_style-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/js_composer_tta.min.css' media='all' />
+<link rel='stylesheet' id='vc_tta_style-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/shortcodes/frontend/vc_tta.min.css' media='all' />
+<link rel='stylesheet' id='vc_tta_toggle_style-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/shortcodes/frontend/vc_tta_toggle.min.css' media='all' />
+<link rel='stylesheet' id='vc_pagination_style-css' href='https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/css/shortcodes/frontend/vc_pagination.min.css' media='all' />
 <link rel='stylesheet' id='list-style-css' href='https://nfra.gov.in/wp-content/mu-plugins/shortcodes/assets/css/list-style.min.css' media='all' />
 <link rel='stylesheet' id='component-helper-css' href='https://nfra.gov.in/wp-content/mu-plugins/shortcodes/assets/css/component-helper.css' media='all' />
 <link rel='stylesheet' id='card-style-css' href='https://nfra.gov.in/wp-content/mu-plugins/shortcodes/assets/css/card.css' media='all' />
@@ -256,19 +137,7 @@ jQuery(document).ready(function($) {
 </head>
 
 <body class="home wp-singular page-template-default page page-id-1087 wp-theme-dbim-theme lang-en style-6 home-3 wpb-js-composer js-comp-ver-9.2 vc_responsive">
-    <div class="modalbox-container hide">
-    <div class="modal-box">
-                <a href="https://nfra.webex.com/weblink/register/r7b7a461a72dbbc3776f0998437153ec5"
-            target="_blank"            class="modalbox-banner" title="Flyer 14">
-            <img src="https://cdnbbsr.s3waas.gov.in/s3e2ad76f2326fbc6b56a45a56c59fafdb/uploads/2026/12/20261201102779668.jpg" title="Flyer 14"                alt="Flyer 14">
-        </a>
-                        <a href="JavaScript:jsvascript:void(0);" class="close-popup" id="s3wassModalpopupClose"
-            data-nonce="0ef409a031" title="Close Popup"
-            aria-label="close popup"><em class="fa fa-times" aria-hidden="true"></em></a>
-            </div>
-
-</div>
-    <div role="status" aria-live="polite" aria-atomic="true" class="sr-only"><span id="sc-site-notification"></span>
+        <div role="status" aria-live="polite" aria-atomic="true" class="sr-only"><span id="sc-site-notification"></span>
     </div>
     <!-- website progress bar start -->
     <div class="website-progress-container">
@@ -768,16 +637,6 @@ jQuery(document).ready(function($) {
                 <div class="newsticker flexslider pd-15" role="region" aria-label="Latest news carousel" >
             <ul class="slides">
                                             <li>
-                                                <a class="with-urlchange" href="https://cdnbbsr.s3waas.gov.in/s3e2ad76f2326fbc6b56a45a56c59fafdb/uploads/2026/11/202611261857558063.pdf"  >
-                            NFRA Webinar on Professional Skepticism – A Conversation on Applying and Evidencing the Questioning Mind                                                            <span class="latest-news">New</span>
-                                                    </a>
-                                            </li>
-                                <li>
-                                                <a class="with-urlchange" href="https://eformnfra2.nic.in/NFRA2"  >
-                            Important notice : Last date of filing NFRA Form-2 is 30th November, 2026 for reporting period 2025-26. Submit NFRA Form-2 on or before the due date to ensure timely compliance. File your form here : https://eformnfra2.nic.in/NFRA2/ .                                                            <span class="latest-news">New</span>
-                                                    </a>
-                                            </li>
-                                <li>
                                                 <a class="with-urlchange" href="https://cdnbbsr.s3waas.gov.in/s3e2ad76f2326fbc6b56a45a56c59fafdb/uploads/2026/11/20261110249985677.pdf"  >
                             NFRA संवाद Volume-4 | July-September 2026                                                            <span class="latest-news">New</span>
                                                     </a>
@@ -969,10 +828,10 @@ As per<strong> Sub Section (2) of Section 132 of the Companies Act, 2013</strong
 	<div class="wpb_text_column wpb_content_element" >
 		<div class="wpb_wrapper">
 			<h2>Media</h2>
-<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 border-radius2" href="https://nfra.gov.in/document-category/press-release/" target="_blank" rel="noopener"><strong class="heading3"> Press Brief</strong></a></p>
-<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/nevents/" target="_blank" rel="noopener"><strong class="heading3"> Events</strong></a></p>
-<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/category/gallery/" target="_blank" rel="noopener"><strong class="heading3"> Gallery</strong></a></p>
-<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/category/speeches-interviews/" target="_blank" rel="noopener"><strong class="heading3"> Speeches</strong></a></p>
+<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 border-radius2" href="https://nfra.gov.in/document-category/press-release/" rel="noopener" target="_blank"><strong class="heading3"> Press Brief</strong></a></p>
+<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/nevents/" rel="noopener" target="_blank"><strong class="heading3"> Events</strong></a></p>
+<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/category/gallery/" rel="noopener" target="_blank"><strong class="heading3"> Gallery</strong></a></p>
+<p><a class="btn accent-color accent-border-color btn-block pd-top15 pd-bottom15 heading3 border-radius2" href="https://nfra.gov.in/category/speeches-interviews/" rel="noopener" target="_blank"><strong class="heading3"> Speeches</strong></a></p>
 
 		</div>
 	</div>
@@ -1348,10 +1207,10 @@ As per<strong> Sub Section (2) of Section 132 of the Companies Act, 2013</strong
                     </div>
         </div></div></div><div class="wpb_column vc_column_container vc_col-sm-4"><div class="vc_column-inner"><div class="wpb_wrapper"><div
     class="gen-list no-border no-bg padding-20 border-radius-medium default-list   normal-font  ">
-    <h2 id="heading-b936f" class="title-font-bold title-font-black">Advertisement / Tenders</h2>    <ul>
+    <h2 id="heading-691b8" class="title-font-bold title-font-black">Advertisement / Tenders</h2>    <ul>
             </ul>
-        <a id="view-all-link-95e8"
-        aria-labelledby="view-all-link-95e8 heading-b936f"
+        <a id="view-all-link-1391"
+        aria-labelledby="view-all-link-1391 heading-691b8"
         href="/document-category/tenders/"  title="View All"        class="btn btn-sm btn-gov btn-style-outline accent-color">View All</a>
     </div>
 </div></div></div></div><div data-vc-full-width="true" data-vc-full-width-temp="true" data-vc-full-width-init="false" data-vc-stretch-content="true" class="vc_row wpb_row vc_row-fluid vc_custom_1553661887277 vc_row-no-padding"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner"><div class="wpb_wrapper">	
@@ -1468,7 +1327,7 @@ As per<strong> Sub Section (2) of Section 132 of the Companies Act, 2013</strong
 <li class="top-sitemap"><a href="https://nfra.gov.in/sitemap/">Sitemap</a></li></ul></nav>                    </div>
                 </div>
             </div>
-            <div class="col-lg-5 col-md-5 col-12">
+            <div class="col-lg-4 col-md-4 col-12">
                 <div class="footer-conts-wrapper d-flex align-items-center">
                     <div class="copy-right-text">
                         <p>
@@ -1477,13 +1336,13 @@ As per<strong> Sub Section (2) of Section 132 of the Companies Act, 2013</strong
                         
                                                                                                 <p class="last-visit">
                         Last Updated:
-                        <span><strong>04.12.2026</strong></span>
+                        <span><strong>15.12.2026</strong></span>
                     </p>
                                         </div>
 
                 </div>
             </div>
-            <div class="col-lg-3 col-md-3 col-xs-12">
+            <div class="col-lg-4 col-md-4 col-xs-12">
                 <div class="footer-conts-wrapper no-border">
                                     <h2 class="footer-heading">Follow Us</h2>
                     <ul class="socialIcons">
@@ -1635,12 +1494,14 @@ jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","curr
 <script id="extrajs-js" src="https://nfra.gov.in/wp-content/themes/dbim-theme/js/extra.js"></script>
 <script id="accessibilityjs-js" src="https://nfra.gov.in/wp-content/themes/dbim-theme/js/accessibility.js"></script>
 <script id="dataTablejs-js" src="https://nfra.gov.in/wp-content/themes/dbim-theme/js/data-table.js"></script>
-<script id="wpb_composer_front_js-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/js/dist/js_composer_front.min.js"></script>
+<script id="wpb_full_width_container-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/js/shortcodes/frontend/functionality/wpb_full_width_container.min.js"></script>
 <script id="vc_waypoints-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/lib/vc/vc_waypoints/vc-waypoints.min.js"></script>
 <script id="vc_waypoints_init-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/js/shortcodes/frontend/functionality/wpb_waypoints_init.min.js"></script>
 <script id="vc_accordion_script-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/lib/vc/vc_accordion/vc-accordion.min.js"></script>
 <script id="vc_tta_autoplay_script-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/lib/vc/vc-tta-autoplay/vc-tta-autoplay.min.js"></script>
 <script id="vc_tabs_script-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/lib/vc/vc_tabs/vc-tabs.min.js"></script>
+<script id="view_enqueue_js_1e3c1d601bc94dd75bb7d9da7bd1f115-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/js/shortcodes/frontend/vc_tta_section.min.js"></script>
+<script id="view_enqueue_js_28b3b7af27d3b3a0ad0c49a5a2729a2f-js" src="https://nfra.gov.in/wp-content/mu-plugins/js_composer/assets/js/shortcodes/frontend/functionality/wpb_prepare_tab_content.min.js"></script>
 <script></script>    <script>
     document.addEventListener('DOMContentLoaded', function () {
 
@@ -1715,7 +1576,7 @@ jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","curr
     </body>
 
 </html>
-<!-- Dynamic page generated in 0.477 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-12-11 09:56:34 -->
+<!-- Dynamic page generated in 0.724 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-17 15:27:39 -->
 
 <!-- super cache -->
